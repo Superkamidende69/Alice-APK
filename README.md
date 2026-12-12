@@ -1,8 +1,35 @@
 # Alice AI for Android
 
-[Download Alice AI 0.62.1 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.62.1.apk)
+[Download Alice AI 0.63.1 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.63.1.apk)
 
 Open the downloaded APK on your phone or tablet to install it. Models are downloaded separately inside Alice AI.
+
+## Alice AI 0.63.1 — thinking labels and cleaner answers
+
+Model cards in **Models → Library** and **Browse** now show:
+
+- **Thinking detected:** recognized thinking markers were found in the local embedded chat template.
+- **Switchable thinking:** the template includes those markers and an `enable_thinking` conditional. This describes a declared template option; it does not add an Alice toggle.
+- **Thinking not detected:** the inspected template has no recognized markers. This does not establish that a model cannot reason; other formats may be unrecognized.
+- **Thinking unverified:** the file is not downloaded, its format/template cannot be inspected, or inspection is incomplete, invalid or over its limits.
+
+Open an installed model for the evidence and Alice's response mode. Copyable model diagnostics include the same details. A **Direct answers** suffix identifies Alice's current direct-answer prefix policy, not a guarantee that a model will obey.
+
+Inspection runs off the UI thread, without loading weights, using the network or editing model settings. Template reads are limited to 64 KiB within the bounded GGUF metadata scan. Results are cached for up to 64 current file paths and invalidate when observed size or modification time changes. Undownloaded cards remain unverified; model names are not used as evidence. Phone cards were rendered and inspected at 390×820.
+
+This APK also includes the unpublished 0.63.0 answer-handling changes. Recognized Qwen3 ChatML thinking templates now start with the thinking block closed to favor direct replies. Templates can place the opening thinking marker in the prompt, so the runtime now reports that state to the output filter. Recognized leading reasoning is filtered before reaching GGUF chat, speech, checkpoints and model-call consumers. Shared reply cleanup handles explicit leading blocks, streamed tag fragments and complete returned responses. Stop remains active while thinking is hidden; a reasoning-only pass gets a specific final-answer limitation.
+
+The filter does not guess which arbitrary untagged prose is private reasoning. Previously stored untagged text is not rewritten. **Start a new chat after updating** to avoid feeding earlier mixed replies back into the model. Generated-token statistics still count tokens spent thinking. Fine-tuned models can disregard brevity instructions.
+
+The linked non-Custom **LuckySexySuccubusQueen135Age/SexyGPT-v2-Thinking-Female-gguf** Q4_K_M file was publisher-checksummed and tested through the production Java GGUF bridge and patched JNI runtime on the build host at 1,024 context tokens. The closed thinking prefix was confirmed and it generated a nonempty 29-token reply without exposed thinking tags. This is distinct from the earlier malformed Custom export.
+
+**Validation:** all **430 automated tests passed**, without failures, errors or skips. The included 0.63 native changes also passed 20 native assertions and the linked-model host test. Original APK signing identity, ZIP integrity and 16-KiB alignment passed. Physical Android layout, voice, performance and general model answer quality remain device checks.
+
+Install over the existing Alice AI app. Models remain separate downloads.
+
+Version: **0.63.1**, Android version code **85**.
+
+APK SHA-256: `6cc8b56fa12219315246fe24cbbc0edfc597e3a2b57f9ea55297977d7161bb4b`
 
 ## Alice AI 0.62.1 — Dirty-Alice template compatibility
 
