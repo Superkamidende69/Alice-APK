@@ -1,6 +1,6 @@
 # Alice AI for Android
 
-[Download Alice AI 0.53.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.53.0.apk)
+[Download Alice AI 0.54.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.54.0.apk)
 
 Open the downloaded APK on your phone or tablet to install it. Models are downloaded separately inside Alice AI.
 
@@ -54,3 +54,25 @@ This release fixes a 0.52.0 image-download bug: the chat-only GGUF header valida
 **Validation:** all **259 automated tests passed**, including container bounds, component assignment, changed-file rejection, deletion, zero-metadata GGUF downloads and checksum failures. The updated Java/JNI setup interface produced a complete SD 1.5 image on the build host. APK signing identity, integrity and alignment checks passed. Physical Android inference and other family/component combinations remain unverified.
 
 APK SHA-256: `f37fa561d6682c74224c42664f09f76c2ebde2a3e2a1193d9fdc94a97a6c16dc`
+
+## Alice AI 0.54.0 — LFM3 Omni vision, hearing and speech
+
+Alice now offers all five language quants from [Abliter8 LFM3 Omni](https://huggingface.co/abliter8-ai/lfm3-2b-omni-abliter8-gguf), with its matching BF16 vision/audio projector. Downloads pin the repository revision and published SHA-256 checksums. The projector stays separate from chat models; known projector imports require their published checksum. Previously downloaded model-SHA files are recognized.
+
+To set up the model:
+
+1. Open **Camera & media → Setup** and choose **Abliter8 Q4_0** for the smallest language quant tested here.
+2. Use **Download next missing file** for the language weights, then again for the matching add-on.
+3. Select **Use selected Omni model for chat**.
+4. Enable **Omni microphone hearing** for local model-based transcription in dictation/live voice.
+5. Optionally enable **Native female speech (experimental)**. Your selected local female voice remains the default.
+
+The pair needs about **2 GB download storage** and roughly **3 GB free RAM** before loading; larger quants/context require more. These estimates do not guarantee fit. Close other apps if needed. The stock LFM3 pair with its smaller add-on remains available separately.
+
+Camera/photos and WAV analysis use the configured pair. Media answers can be continued in chat or read aloud. Microphone turns are limited to ten seconds, use local endpoint detection, stop when leaving the foreground and are not saved. Live voice follows transcription → chat/tools → speech; existing action confirmations remain.
+
+Optional native speech uses LFM3's own depthformer/LiquidCodec path with the embedded TTS template's female-voice instruction. Synthesis uses bounded short chunks, supports cancellation and restores ordinary text-generation state afterward. PCM playback uses temporary audio focus. It is experimental, foreground-only and may be slower than voice packs. The model's natural pace applies; voice-pack/playback-speed choices apply to the default voice. Video, full duplex and voice cloning are not enabled.
+
+**Validation:** all **277 automated tests passed**, plus real native host checks using the publisher-checksummed Abliter8 Q4_0 and BF16 projector: text generation, red-image recognition, speech transcription, native speech, speech round-trip transcription and text generation after synthesis cancellation. APK signing identity, integrity and alignment checks passed. Physical Android microphone/playback, tablet RAM fit and latency remain unverified. Other quants have not received the same host inference test. The model card leaves speech generation and video unqualified.
+
+APK SHA-256: `f9e3b75ee5ac1ed0e05ee2573cc13a0297a4a06311479d6743f49be194b02fec`
