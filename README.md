@@ -1,8 +1,33 @@
 # Alice AI for Android
 
-[Download Alice AI 0.58.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.58.0.apk)
+[Download Alice AI 0.59.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.59.0.apk)
 
 Open the downloaded APK on your phone or tablet to install it. Models are downloaded separately inside Alice AI.
+
+## Alice AI 0.59.0 — organized interface rebuild
+
+Alice now uses five persistent destinations: **Home**, **Chats**, **Tools**, **Models** and **Settings**. Phones use bottom navigation; wider screens use a fixed left rail. The black background remains, with a shared hierarchy of headings, cards, fields and controls.
+
+- **Home:** start or continue a draft, use voice or web search, inspect the selected model/context and device resources, and reopen recent chats. Tablet Home uses two columns.
+- **Chats:** a dedicated searchable conversation page with message counts and latest-message excerpts.
+- **Tools:** searchable groups for Research & knowledge, Create & communicate, Plan & organize, and Configure & automate. Tablet layouts use two columns.
+- **Settings:** separate Assistant, Memory & context, Chat & display, Voice, Device, and About & privacy sections.
+- **Chat:** separated message turns, a compact scrollable action strip, and a composer checked at compact sizes.
+- **Agents and image tools:** pinned headers and grouped controls. Image-model management has Library, Add models and Setup tabs.
+
+Open **Tools → Agents**, **Tools → Skills & tools**, **Tools → Image studio**, or **Tools → Camera & media** for those features. Personality is under **Settings → Assistant**; memory and context controls are under **Settings → Memory & context**. Free web search remains available from Home and Tools.
+
+Navigation stays visible inside models, settings and chat history, and adapts when window height is limited. The selected page, settings section, tool/history filters and model-library tab restore alongside the existing draft state. Switching pages keeps one top-level page open at a time.
+
+Existing local models, chats, memory, tools, voice, image generation, downloads, Stop controls and background work are retained. Models are downloaded separately. Install this APK over the existing Alice AI app.
+
+Optional rendered previews: [Phone Home](Alice-AI-0.59.0-Phone.png) · [Tablet Tools](Alice-AI-0.59.0-Tablet.png)
+
+**Validation:** all **349 automated tests passed**, including the existing feature suites and new navigation, state recovery, settings, compact-layout and tablet-column checks. Native phone/tablet renders were inspected. Original signing identity, APK ZIP integrity and 16-KiB alignment passed. Physical-device layout, keyboard/insets, accessibility and background behavior still need device testing.
+
+Version: **0.59.0**, Android version code **79**.
+
+APK SHA-256: `ba35fffde0cea3a490364f65f30f1046b59a5e679fa8609f814ba4f83977d795`
 
 ## Alice AI 0.58.0 — free web research, tools and local agents
 
