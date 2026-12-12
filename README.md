@@ -1,8 +1,35 @@
 # Alice AI for Android
 
-[Download Alice AI 0.59.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.59.0.apk)
+[Download Alice AI 0.60.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.60.0.apk)
 
 Open the downloaded APK on your phone or tablet to install it. Models are downloaded separately inside Alice AI.
+
+## Alice AI 0.60.0 — date-aware free search
+
+Web search remains **free, with no API key or subscription**. Automatic filtering now recognizes requests such as today, now, current/latest, yesterday, this week, this month and this year using the device clock and time zone. Results show the evidence window and applied search filter. Manual search ranges remain available.
+
+To ask about current information:
+
+1. Open **Home → Web search** or **Tools → Web search**.
+2. Keep **Automatic · match the question** and enter a clear question.
+3. Choose **Read & answer** to read up to three public source pages before generation.
+4. Inspect the publication dates, excerpts and citations.
+
+For current questions, search summaries, undated pages, future-dated pages and publications outside the requested window cannot establish a current answer. A recently published excerpt containing only older-year references is flagged as historical. Mixed-year evidence keeps a warning to distinguish the periods. If no source qualifies, Alice returns an explicit source-check limitation before loading a model.
+
+Fetching a page today does not prove its figures are current. Publication metadata is kept separate from fetch time, modification dates and event times. Static Article/NewsArticle JSON-LD can supply datePublished without executing scripts. Grounded prompts include the captured device date and evidence window, and a final check replaces recognizable older-year-only drafts with a limitation.
+
+Research agents use date-aware search and conclusion checks, including when a model's search phrase omits the goal's temporal words. Source-read status and publication dates remain in saved task records. Ordinary daily planning and successful local clock/device observations retain their existing behavior.
+
+This is conservative English phrase/date screening, not verification of every fact or measurement period. Useful undated live pages may be refused, provider filters can still return older material, and model answers still require source review. Generic current/latest uses the last seven calendar dates; today uses the local calendar day and this week starts on Monday. Device clock accuracy matters.
+
+The 0.59 interface and existing local assistant features are retained. Models are separate downloads; install this APK over the existing Alice AI app.
+
+**Validation:** all **371 automated tests passed**, including stale-year cases, time-zone boundaries, date anchoring, publication metadata, grounding, source-reading consent and research-agent checks. A live host check returned ten public results and correctly classified an undated IANA page as having an unknown publication date for current-information purposes. Original signing identity, APK ZIP integrity and 16-KiB alignment passed. Physical-device networking, source coverage and model answer quality still need testing.
+
+Version: **0.60.0**, Android version code **80**.
+
+APK SHA-256: `1a3b1036aeb1fe752eef4870ee1d141c92aaeac81c2c3cf5d69681e92c145625`
 
 ## Alice AI 0.59.0 — organized interface rebuild
 
