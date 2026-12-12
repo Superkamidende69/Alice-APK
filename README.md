@@ -1,8 +1,29 @@
 # Alice AI for Android
 
-[Download Alice AI 0.62.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.62.0.apk)
+[Download Alice AI 0.62.1 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.62.1.apk)
 
 Open the downloaded APK on your phone or tablet to install it. Models are downloaded separately inside Alice AI.
+
+## Alice AI 0.62.1 — Dirty-Alice template compatibility
+
+The native runtime now recognizes the published Dirty-Alice custom chat template when llama.cpp's ordinary formatter rejects it. Matching uses template contents, independently of filenames or catalog entries. It handles both literal and escaped newline forms and preserves message text. The custom format uses its own start boundary instead of prepending the legacy export's misleading quote-valued BOS token. Other model formats retain their existing handling; this is a specific compatibility formatter, not universal Jinja support. Model weights are not edited.
+
+To use the tested Dirty-Alice export:
+
+1. Install this APK over the existing Alice AI app.
+2. Open **Models → Browse → Paste link** and enter **https://huggingface.co/mradermacher/Dirty-Alice-GGUF**.
+3. Download **Dirty-Alice.Q4_K_M.gguf** — **319,740,480 bytes**, approximately **320 MB**.
+4. Select it and start a new chat. Models remain separate downloads.
+
+The publisher-checksummed Q4_K_M at revision `f8303112110ecfba455f317b20573d23188d263d` successfully loaded and generated a greeting through the patched native JNI runtime on the build host with a 1,024-token context. Model SHA-256: `ad51ef4ef7e8347175a05725ccecaba58319aa3cebf9de1f0d4e26290ce8f8db`.
+
+The original **D1rtyB1rd/Dirty-Alice/Dirty-Alice-fp16.gguf** (934,267,936 bytes) passed template loading after this fix but immediately ended the tested replies without text. Its runtime also warns of missing pre-tokenizer metadata. A host-only experiment supplying Qwen2 pre-tokenizer metadata did not resolve that empty output; the experimental override is not shipped. This original artifact is not claimed repaired. Use the tested Q4 re-export for this model.
+
+**Validation:** all **400 automated tests** and **15 native formatting assertions** passed. Original APK signing identity, ZIP integrity and 16-KiB alignment passed. The Q4 model smoke test ran on the build host; physical Android loading, RAM fit and general reply quality still need device testing.
+
+Version: **0.62.1**, Android version code **83**.
+
+APK SHA-256: `a4c1e7b0c0bcf98294d49de835824f32956429ff7dc51fa071acaf1a0e68499d`
 
 ## Alice AI 0.62.0 — detailed RAM and model error diagnostics
 
