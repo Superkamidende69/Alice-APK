@@ -1,6 +1,6 @@
 # Alice AI for Android
 
-[Download Alice AI 0.52.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.52.0.apk)
+[Download Alice AI 0.53.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.53.0.apk)
 
 Open the downloaded APK on your phone or tablet to install it. Models are downloaded separately inside Alice AI.
 
@@ -38,3 +38,19 @@ This update also includes stronger repeated-sentence detection and GGUF repetiti
 **Validation:** all **240 automated tests passed**, APK integrity, signing identity and 16-KiB alignment checks passed. The pinned native runtime produced a complete 256×256 test image on the build host. Physical Android performance, memory fit, notifications and Stop behavior still need device testing.
 
 APK SHA-256: `98c728e8ce3db1a54551bd82176f683b84780880f55d81a40986e332f565ea96`
+
+## Alice AI 0.53.0 — open image-model library
+
+Open **Image studio → Image models** to import local **GGUF/safetensors** weights, browse files in a Hugging Face repository, or download a direct HTTPS weight-file link. Repository downloads pin revisions and verify publisher SHA-256 checksums when available. Direct links support an optional expected checksum; otherwise a local fingerprint is labeled separately. Saved encrypted Hugging Face tokens are reused for access.
+
+Select a base checkpoint/denoiser and assign matching CLIP-L, CLIP-G/OpenCLIP, T5 and VAE components as needed. Embedded components satisfy their slots. Alice reports missing components and checks file roles before loading. Changed or missing assets require re-import. Stored files can be inspected and deleted without deleting generated images.
+
+Native paths cover **SD 1.x, SD 2.x, SDXL, SD3 and Flux 1**. Recognition is not a guarantee that a particular model variant, quantization or component combination will run. Imported setups are experimental. MOSS/Qwen-image, Flux 2, Wan and other newer architectures, arbitrary LoRAs, video/inpainting-only paths, split shards and ONNX/TFLite pipelines still require further support. No remote Python or pickle checkpoint code is executed.
+
+Memory estimates now account for family, selected weight sizes and image size. Conservative free-RAM floors at 256 pixels are 2.5 GiB for SD 1.x, 3.5 GiB for SD 2.x, 6 GiB for SDXL and 12 GiB for SD3/Flux, with at least 1 GiB above selected weight bytes. Larger sizes add headroom. Large families will often exceed a tablet's RAM. Fit is not guaranteed. Existing background generation, Stop, saved PNGs, export and sharing remain.
+
+This release fixes a 0.52.0 image-download bug: the chat-only GGUF header validator rejected valid image GGUFs with zero metadata fields. Image downloads now use image-container validation.
+
+**Validation:** all **259 automated tests passed**, including container bounds, component assignment, changed-file rejection, deletion, zero-metadata GGUF downloads and checksum failures. The updated Java/JNI setup interface produced a complete SD 1.5 image on the build host. APK signing identity, integrity and alignment checks passed. Physical Android inference and other family/component combinations remain unverified.
+
+APK SHA-256: `f37fa561d6682c74224c42664f09f76c2ebde2a3e2a1193d9fdc94a97a6c16dc`
