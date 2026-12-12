@@ -1,8 +1,29 @@
 # Alice AI for Android
 
-[Download Alice AI 0.54.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.54.0.apk)
+[Download Alice AI 0.58.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.58.0.apk)
 
 Open the downloaded APK on your phone or tablet to install it. Models are downloaded separately inside Alice AI.
+
+## Alice AI 0.58.0 — free web research, tools and local agents
+
+Web search stays **free, with no API key or subscription**. Open **Home → Web search** to use date-range and website-only filters, up to ten results, duplicate cleanup, Refresh and one-tap research across up to three different websites. Search uses DuckDuckGo's public HTML/Lite pages. Ordinary failures get at most one alternate-format request; verification/rate limits offer the browser.
+
+Source reading uses two workers and an eighteen-second overall wait while preserving citation order. Source cards distinguish search summaries from fetched page excerpts and show fetch time plus a valid site-provided publication date when available. Date filters depend on the search engine. Unavailable pages keep an explicitly labeled summary fallback. Answers still depend on the selected local model; source links do not guarantee correctness.
+
+This APK also includes the unpublished 0.55–0.57 improvements:
+
+- **Home → Skills & tools:** per-chat reply profiles, a bounded custom profile, tool-route preview, separate sensor/model-selection controls, and Editing, Decision support and Troubleshooting profiles.
+- **Local utilities:** unit/temperature/storage conversions, calendar-day calculations, tips, bill splits and Unicode text statistics without loading a language model.
+- **Home → Agents:** Planning, Research and Device diagnostics with one local model, actual tool-result traces, saved tasks, manual Resume, background progress and Stop.
+- Agent runs allow at most six decisions and five minutes. Tools are read-only; web/device access is opt-in. Invalid plans, repeated calls, disabled tools, context overflow and storage errors are handled explicitly. Conclusions can be wrong; inspect observations.
+
+Models remain separate downloads. Local inference stays on the device. Web queries go to DuckDuckGo and selected source sites are contacted when you choose to read them. No paid search service, hosted Alice relay, model API, arbitrary code execution or simultaneous multi-agent execution is added.
+
+**Validation:** all **337 automated tests passed**, original APK signing identity, ZIP integrity and 16-KiB alignment passed. A live host check returned ten Android documentation results and read an IANA source page. Physical Android UI/network/background behavior and model-specific answer quality still need device testing.
+
+Version: **0.58.0**, Android version code **78**. Install over the existing Alice AI app.
+
+APK SHA-256: `4558cc72f3718dcb008a699beb78df2b1440a43718b94a25432ffd683f3eb4f4`
 
 Version 0.43.0 adds automatic working memory, a review inbox for proposed long-term memories, and memory maintenance for conflicting facts and review reminders. All memory processing stays on the device.
 
