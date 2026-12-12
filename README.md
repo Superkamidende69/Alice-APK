@@ -1,8 +1,30 @@
 # Alice AI for Android
 
-[Download Alice AI 0.60.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.60.0.apk)
+[Download Alice AI 0.62.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.62.0.apk)
 
 Open the downloaded APK on your phone or tablet to install it. Models are downloaded separately inside Alice AI.
+
+## Alice AI 0.62.0 — detailed RAM and model error diagnostics
+
+Open **Home → RAM details**, **Settings → Device → RAM details**, or **Models → Library → select model → RAM details**.
+
+- Device RAM shows Android available memory, usage, low-memory status, threshold and headroom, with explicit binary MiB/GiB units.
+- Alice's visible process footprint shows proportional resident memory (PSS), process coverage and the highest observed subtotal during the visit. Java/native heaps, RSS, cache and swap appear separately; overlapping counters are not added together.
+- Measurements refresh every 15 seconds while the page is visible. Refresh and Copy RAM report are available. Home uses lightweight device readings; no background memory monitor or new permission is added.
+- Selected-model estimates distinguish disk weights, context-scaled F16 KV cache where the GGUF header supports it, and a rough runtime/compute allowance. Unsupported or incomplete headers remain Unknown. The catalog fit filter remains a generic estimate; neither estimate guarantees fit.
+- Optional **Inspect model file mappings** separates virtual mapped size from resident RSS/PSS for the selected file in the main process. It excludes KV/compute allocations and other processes. No mapping does not mean zero model memory.
+
+Android can cache readings and restrict process visibility. Available memory includes memory Android expects to reclaim; swap is not extra physical RAM. Heap counters overlap process footprint. These are OS observations and clearly labeled estimates, rather than an exact per-model allocation meter.
+
+This release also includes the unpublished 0.61 model diagnostics: chat and on-device tests retain the actual bounded inference error instead of always reporting format/RAM. Tap **Model error**, or open **Models → Library → select model → Model diagnostics**, to inspect and copy the local GGUF header, selected context and last failure. Reports exclude prompts and replies; model weights are not edited and nothing is uploaded automatically. Native load/decode failures retain their available error details. This exposes the reason a particular file fails; it does not guarantee support for every GGUF architecture or repair the linked gated SexyGPT model.
+
+Install over the existing Alice AI app. Models are separate downloads.
+
+**Validation:** all **400 automated tests passed**, with no failures, errors or skips. APK original signing identity, ZIP integrity and 16-KiB alignment passed. Physical-device RAM accuracy, process restrictions and model loading still require verification on the target device.
+
+Version: **0.62.0**, Android version code **82**.
+
+APK SHA-256: `b96fa56d9496fb2ac784302f36933f1df6bd16297ca70850db3b41c02a12c7dd`
 
 ## Alice AI 0.60.0 — date-aware free search
 
