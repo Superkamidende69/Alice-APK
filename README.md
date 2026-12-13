@@ -1,8 +1,26 @@
 # Alice AI for Android
 
-[Download Alice AI 0.63.1 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.63.1.apk)
+[Download Alice AI 0.64.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.64.0.apk)
 
 Open the downloaded APK on your phone or tablet to install it. Models are downloaded separately inside Alice AI.
+
+## Alice AI 0.64.0 — separate thinking and final answers
+
+Recognized thinking from local GGUF models now appears in a separate, collapsed **Thinking** section above Alice's final answer. Thinking is saved separately with the chat; Copy, Share, voice, conversation context and background notifications use the final answer. The draft can be expanded locally, but it is raw model output and may be incomplete or misleading. Previously saved mixed replies are not rewritten, so start a new chat after installing.
+
+For recognized Qwen3 thinking templates, Alice reserves output space for an answer. **Automatic** uses a direct-answer prefix when the template explicitly supports switching thinking off; otherwise it lets the model think before answering. The per-model **Response mode** offers Automatic, Model template, and Direct answer. Model template permits a larger thinking budget. A **thinking budget reached** label appears if Alice closes a thinking phase to make room for the answer. These controls are best-effort, and a small model can still produce an incomplete, poor or thinking-only answer. A thinking-only pass gets a clear local status and Retry instead of an empty chat message or Continue. Stop and background checkpoints preserve a bounded local draft without passing it into future prompts.
+
+**Settings → Chat & display → Prefer finished answers** adds brief guidance to favor a direct, readable answer over narration of how the model plans to respond. Model personality and other instructions remain available. Model cards and diagnostics show the selected response mode alongside template-based thinking detection.
+
+The linked, working non-Custom **LuckySexySuccubusQueen135Age/SexyGPT-v2-Thinking-Female-gguf** Q4_K_M file was checksum-verified and exercised through the production Java GGUF bridge and patched native runtime on the build host at a 1,024-token context. With the bounded thinking phase it produced separate final text for both a greeting and a story request. The malformed Custom export remains a different, unsupported file. This host check establishes the output boundary for those requests, not general answer quality or device performance.
+
+**Validation:** all **447 automated tests passed**, with no failures, errors or skips. Native checks covered context/output limits, cancellation, recovery and model-specific response modes. Original APK signing identity, ZIP integrity and 16-KiB alignment passed. Physical Android voice, background execution, layout and general answer quality still need device testing.
+
+Install over the existing Alice AI app. Models remain separate downloads.
+
+Version: **0.64.0**, Android version code **86**.
+
+APK SHA-256: `3c26a40b45d75a62dc80cac6c92c2cbb9d40e402ca433c63ffd6d60d4a487b92`
 
 ## Alice AI 0.63.1 — thinking labels and cleaner answers
 
