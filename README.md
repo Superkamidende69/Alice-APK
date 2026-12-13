@@ -1,8 +1,81 @@
 # Alice AI for Android
 
-[Download Alice AI 0.64.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.64.0.apk)
+[Download Alice AI 0.68.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.68.0.apk)
 
 Open the downloaded APK on your phone or tablet to install it. Models are downloaded separately inside Alice AI.
+
+## Alice AI 0.68.0 — focused composer, thinking controls and performance updates
+
+Install this APK over your existing Alice AI app. Models remain separate downloads.
+
+- The message field and Send stay visible while secondary buttons hide until the composer is focused. Stop remains accessible during generation.
+- Tap the sparkle button while editing, or use **Settings → Chat & display → Thinking & intelligence**, for the Thinking switch and **Low, Medium, High, Extra high** effort levels. **Model defaults** restores the previous model policy.
+- Effort changes guidance and supported thinking budgets, rather than the model's underlying intelligence. Native thinking switching currently supports recognized Qwen3 templates. Other model formats receive guidance and may not obey Thinking Off. Existing context/output limits still apply.
+- This APK includes the previously unpublished dependency updates, optional weekly runtime checks, Compact context, response timing, exact token-count cache and guarded GGUF prompt reuse from 0.65–0.67.
+
+**Validation:** all **483 automated tests passed**, with zero failures, errors or skips. Android build and lint passed with **zero lint errors and 111 warnings**. Original signing identity, APK ZIP integrity and 16-KiB alignment passed. Phone idle/expanded composer renders were inspected. Physical Android keyboard, voice, model behavior and performance still need device testing; no tablet speedup is claimed.
+
+Version: **0.68.0**, Android version code **90**. APK: **73,250,056 bytes**.
+
+APK SHA-256: `8b700e79a56d7b44ae234ffb3946b35c9fb435404e4bd9ab28fff37aa4fdcd91`
+
+### Composer and effort details
+
+The idle composer keeps the message field and Send visible. Focus reveals attachment/tools, voice, chat options where space permits, and a sparkle control for Thinking & intelligence. Normal phone/tablet layouts expand vertically while editing; short landscapes retain a compact layout. Focus loss, hiding the keyboard through Alice, and hardware/IME Back collapse secondary controls. Send becomes Stop during a running reply and remains reachable. Actual Android keyboard/back-navigation behavior still needs device testing.
+
+Tap the sparkle while editing, or open Settings > Chat & display > Thinking & intelligence. The dialog contains a Thinking switch and Low, Medium, High and Extra high effort. Apply saves preferences for future model loads; idle engines unload to apply the choice. Cancel leaves settings unchanged. Model defaults clears the composer overrides and restores each model's Response mode policy. Until the switch is changed it is labeled Model default; effort alone preserves that thinking policy.
+
+For recognized Qwen3 ChatML thinking templates, an explicit Thinking On starts the thinking phase; Off requests the direct-answer prefix. Other architectures keep their existing native template policy and receive direct-answer/carefulness guidance through assistant instructions. Untagged thinking or model noncompliance cannot be reliably suppressed by a switch. Global composer thinking choices override per-model Response mode only where native switching is supported.
+
+Effort budgets are Low 64, Medium 128, High 256, Extra high 512 thinking tokens where supported. The existing shared-context/output reserve can impose a smaller cap, so adjacent levels may behave similarly with short contexts. Effort also changes answer guidance for checking assumptions and alternatives. It does not change model weights, training capability, context allocation, CPU threads or automatically enable review passes. Higher effort may take longer. Thinking output remains separated from final text using existing supported markers.
+
+Includes earlier dependency updates, optional update checks, exact token-count caching, Compact context, performance timing and guarded native prompt reuse. Physical Android voice, keyboard, layout and model-specific response quality remain device checks.
+
+Validation: all 483 automated tests passed, zero failures/errors/skips. Android build and lint passed; lint findings: {'Warning': 111}. Original signing identity, ZIP integrity and 16 KiB alignment verified. Phone idle/expanded composer renders inspected. APK size: 73250056; SHA-256: 8b700e79a56d7b44ae234ffb3946b35c9fb435404e4bd9ab28fff37aa4fdcd91.
+
+### Included dependency maintenance and update checks
+
+- PDF cryptography modules bcprov, bcpkix and bcutil explicitly aligned at 1.87 (was PDFBox-transitive 1.72).
+- AndroidX Core 1.15.0 (was 1.13.1), compatible with compileSdk 35. Later AndroidX and MediaPipe releases remain review candidates, not blind upgrades.
+- Settings > About & privacy > Runtime & dependency updates: installed inventory, manual metadata checks, optional weekly checks on app launch, cached status, and Alice APK download repository.
+- Tracks Alice APK, AndroidX, MediaPipe, PDFBox, jsoup, Bouncy Castle, Sherpa voice, llama.cpp, image runtime and image GGML.
+- Weekly checks default off; GitHub and Maven see IP address, no chats/tokens/models sent. No code, weights or APKs auto-installed. No periodic background service.
+- Stable numeric Maven versions only, bounded HTTPS responses, standard TLS checks, fixed hosts, no redirects, individual failure status, six-hour automatic retry cooldown, seven-day successful check interval, old report reset on APK version change.
+- Exact runtime commits retained; changed upstream commits require a rebuilt and tested APK.
+- Remaining Bouncy Castle EST trust-manager warning retained, not suppressed. Bytecode inspection confirmed its helper has a trust-all server method. Alice does not call EST, and app HTTP uses standard platform TLS. This is not a guarantee about all library paths.
+- Physical-device networking, UI and voice/model performance need device testing.
+
+Validation: build passed; all 460 tests passed (zero failures/errors/skips), including AES-256 encrypted PDF load and rejection of wrong passwords. Lint: {'Warning': 106}. Original signing certificate, ZIP integrity and 16 KiB alignment verified. All ten metadata endpoints responded HTTP 200 in a live host check. APK bytes: 73227032; SHA-256: 10758d09b231d958ceafa33558be9562b3262d681df50fa28d6d1da5056cb428.
+
+### Included performance measurements and Compact context
+
+Tap a completed reply's token-speed line to see model-ready, prompt-ready, first output and first final-answer text timing. These are monotonic milestones from request start, not additive phase durations. Model-ready includes worker queue delay; prompt-ready includes recall and counting. Final-answer availability is measured before UI/speech scheduling and excludes thinking. Voice timing is not measured. Existing saved statistics remain readable.
+
+GGUF token counts use a bounded exact-result cache per engine (16 entries, at most 65,536 retained UTF-16 characters). The cache contains prompt text only in process memory and clears when the engine closes. Failed token counts are not cached. Models and tokenizers do not share entries. This avoids repeated tokenization during prompt construction and usage calculations; it does not reuse native KV state or skip model inference.
+
+Settings > Memory & context > Context priority > Compact context caps AssistantPrompt inputs at 1,536 tokens or the existing smaller budget, with at most two recalled sources and up to 256 recall tokens. This is optional; Balanced remains the default. Smaller prompt allocation trades older history and recall for reduced prompt processing, not a smaller model context allocation. Saved memories are not deleted. Existing safety/grounding instructions remain subject to the same fit checks. Oversized input gives a prompt-budget limitation rather than being silently truncated.
+
+Alice already retained the loaded model between normal messages; the new meter identifies whether it was reused. Native conversation KV reuse, hardware/thread autotuning, and new voice pipeline changes are not implemented in this release.
+
+Includes 0.65.0 dependency maintenance and optional runtime update checks, plus earlier audit fixes. Physical-device latency, voice, model correctness and resource use still need device testing; no numeric speedup is claimed.
+
+Validation: all 472 automated tests passed, zero failures/errors/skips. Android build and lint passed; lint findings: {'Warning': 106}. Original signing identity, ZIP integrity and 16 KiB alignment verified. APK size: 73229082; SHA-256: e109360cb8c03a7ae3c06f9ed05f43952ed899178d39543e8784628a7e8eaacd.
+
+### Included native prompt reuse
+
+Supported causal transformer text models can reuse an exact token prefix from the last completed prompt on the same loaded engine. Reuse requires at least 32 matching tokens, retained positions starting at zero, and successful sequence-tail removal. At least the last prompt token is decoded again to refresh logits. Generated answer tokens are not used as the prefix index. Cached token IDs live only with the engine; no new model, context allocation, or on-disk KV snapshot is created.
+
+Recurrent and hybrid models, noncausal contexts, smaller new prompts, lost prefix positions, changed leading tokens, or rejected sequence removal use full processing. An interrupted or failed generation is not retained as a reusable prompt. Media/speech context resets and response-mode changes invalidate the index. Unloading the engine removes the state. No model compatibility is inferred from a filename.
+
+Settings > Chat & display > Reuse GGUF prompt state enables/disables the feature (default enabled), taking effect on the next model load. Idle setting changes unload the current model. Other backends retain their existing behavior.
+
+Tap a completed reply's token-speed details for prompt tokens reused / total across passes, and cumulative native prefill milliseconds. Prefill begins after native tokenization and includes cache maintenance and decoding. Output token counts exclude reused prompt tokens. Benefits depend on the actual common prefix; changes in memory, clocks or conversation formatting may reduce reuse to zero. A cache does not increase the model's context window or guarantee identical floating-point results for every model.
+
+Host validation used publisher-checksummed bartowski/SmolLM2-135M-Instruct-GGUF, SmolLM2-135M-Instruct-Q4_K_M.gguf at revision 09816acd5d99df7be770d85ea30822623dab342c, 105454432 bytes, SHA-256 2e8040ceae7815abe0dcb3540b9995eaa1fa0d2ca9e797d0a635ae4433c68c2d. Through the production JNI implementation, repeated prompts reused 55 of 56 tokens and a changed follow-up reused 44. Cached/fresh output matched in the final checks for repeated, changed, smaller and unrelated prompts, response-mode reset, and disabling/re-enabling caching. Cancellation recovery also passed with zero prompt reuse after interruption. An earlier shorter-prompt divergence led to unconditional full processing for smaller new prompts. Logs retained; temporary test weights were removed after testing and are not in the APK.
+
+Physical Android performance and model-specific output quality remain device checks. No tablet speedup percentage is claimed. Includes earlier dependency maintenance, update checks, token-count cache, Compact context, timing and audit fixes.
+
+Validation: all 474 automated tests passed (zero failures/errors/skips). Android build and lint passed; lint findings: {'Warning': 107}. Original signing identity, ZIP integrity and 16 KiB alignment verified. APK size 81090251, SHA-256 e37f9ff4c4935f4642ffa4bed488dcff8dc5c1ae40411510959ca57a9f62a269.
 
 ## Alice AI 0.64.0 — separate thinking and final answers
 
