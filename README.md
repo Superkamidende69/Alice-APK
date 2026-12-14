@@ -1,8 +1,26 @@
 # Alice AI for Android
 
-[Download Alice AI 0.68.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.68.0.apk)
+[Download Alice AI 0.69.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.69.0.apk)
 
 Open the downloaded APK on your phone or tablet to install it. Models are downloaded separately inside Alice AI.
+
+## Alice AI 0.69.0 — embedding, image-runtime and privacy fixes
+
+Install over your existing Alice AI app. Models remain separate downloads. This APK retains the composer, Thinking controls, effort levels and performance updates from 0.68.0.
+
+- Migrated semantic-memory embeddings to the current llama.cpp batch API. Five host JNI test inputs produced vectors exactly matching the previous bridge, including a repeated-input check.
+- Fixed the upstream tiny-autoencoder initialization-order bug with a guarded, idempotent patch. The image sub-build now checks incremental dependencies so a patched header cannot leave an old library linked. Alice still disables the optional TAESD path; actual tiny-autoencoder inference was not tested.
+- Removed the isolated, unused 54-class EST certificate-enrollment package from Bouncy Castle's PDF crypto artifact. The build rejects unexpected package contents or references from retained classes. PDF CMS/PKCS support remains, password- and certificate-encrypted PDF tests passed, and the upstream 1.87 MIT license is bundled. No trust-manager warning suppression was added.
+- Added explicit Android backup rules excluding app data from automatic cloud backup and device transfer. Manual exports remain available. OEM enforcement needs physical-device checks.
+- Removed an unused message-hint string.
+
+**Validation:** all **487 automated tests passed**, with no failures, errors or skips. Android build and fresh online lint passed with **zero lint errors and 108 remaining warnings**, down from 111. The trust-manager, missing extraction-policy and unused-resource warnings are gone. Remaining notices include translation cleanup, storage API suggestions, dependency versions, target SDK, ARM64-only packaging and a programmatic view constructor. Other upstream native warnings from the previous audit remain; this is the first fix batch.
+
+Original APK signing identity, ZIP integrity and 16-KiB alignment passed. APK inspection confirmed the license is included and EST classes are absent from DEX. Host embedding checks do not replace physical Android model, image, backup, voice or UI testing.
+
+Version: **0.69.0**, Android version code **91**. APK: **78,603,638 bytes**.
+
+APK SHA-256: `606d65e45dbe2b03f6b9511ec5e6c1a96376963d1f2427446430614f71bd8b76`
 
 ## Alice AI 0.68.0 — focused composer, thinking controls and performance updates
 
