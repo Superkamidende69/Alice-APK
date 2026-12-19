@@ -1,8 +1,23 @@
 # Alice AI for Android
 
-[Download Alice AI 0.73.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.73.0.apk)
+[Download Alice AI 0.75.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.75.0.apk)
 
 Open the downloaded APK on your phone or tablet to install it. Models are downloaded separately inside Alice AI.
+
+## Alice AI 0.75.0 — project summaries and conversation continuity
+
+Install this update over 0.73.0 or 0.74.0 on ARM64 Android 8.0 or later. It uses the same debug signing certificate and permissions.
+
+- Open **Chat options → Project summary** to review your working brief, goals, decisions, constraints and open questions. Try “Where did we leave off?” or “What did we decide?” These English commands work offline without loading a model.
+- Send “Next step: test offline voice” to record a task in this chat. Ask “What's my next step?” to review it. Say “Next step done” to clear the active step. History and reviewed briefs remain unchanged. Recording a step does not execute it or set a reminder.
+- Choose **Continue in new chat** to review and edit a short brief before starting a new thread. The original conversation stays intact. Your usual history and saved memory settings still apply.
+- This update includes the 0.74.0 follow-up improvements. Alice can look back up to eight exchanges for short follow-ups and identify a choice like “the second one” in a clear numbered list. Adjust **Follow-up context** under **Chat options → Memory for this chat**.
+
+The summary relies on explicit statements and can miss informal wording. Paused recall, paused short-term memory and archived spaces disable project summaries.
+
+All 537 automated tests passed. Android lint reported 0 errors and 107 warnings. Testing used Robolectric and simulated generation. Physical device testing remains outstanding.
+
+[SHA-256 checksum](Alice-AI-Android-0.75.0.apk.sha256) · 73,282,669 bytes · Version code 97
 
 ## Alice AI 0.73.0 — automatic model routing
 
