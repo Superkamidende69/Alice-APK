@@ -1,8 +1,33 @@
 # Alice AI for Android
 
-[Download Alice AI 0.69.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.69.0.apk)
+[Download Alice AI 0.73.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.73.0.apk)
 
 Open the downloaded APK on your phone or tablet to install it. Models are downloaded separately inside Alice AI.
+
+## Alice AI 0.73.0 — automatic model routing
+
+Install this signed update over Alice on an ARM64 phone or tablet running Android 8.0 or later. Manual selection remains the default.
+
+1. In **Models → Library**, select your everyday model. Open each model you want Alice to switch to and choose **Run on-device test**.
+2. Open **Models → Library → Model routing** and turn on **Automatic routing**. You can also find it under **Settings → Assistant**.
+3. Set preferences for everyday chat, coding, writing, research and voice, or leave them on Automatic. **Preview a request** shows a suggested model without sending a message or loading weights.
+4. Tap **Auto** under a routed reply to see which model Alice used and why.
+
+Alice checks the current RAM estimate and successful local tests before switching models. Voice favors the shortest measured time to first text. Research, documents and long inputs favor larger context windows. Coding uses model name hints. You can override these choices per task. If a model fails to load, Alice can try your default before generation begins. Routing runs locally and never downloads a model or starts a search.
+
+### Other changes since 0.69.0
+
+- **Model setup and diagnostics** show format issues, estimated context cache sizes, load time, first visible text, and a sample of test process RAM. Changing a model’s context, format or per-model response mode requires another successful test for automatic selection.
+- **Missing chat templates** can be resolved automatically for matching Llama 3 tokenizers. For other models, open **Chat format** to select the publisher’s recommended format. The model file stays unchanged.
+- **Mini-Qwen4 MoE 160M** is available in the catalog using the publisher’s Q8 GGUF export.
+
+All 520 automated tests passed, including 12 routing tests. Android lint reported 0 errors and 107 warnings. The APK passed signing, ZIP integrity and 16 KiB alignment checks. The certificate and Android permissions match 0.72.0. The routing tests used simulated model results. Speed, memory use and answer quality vary by model and device.
+
+Version **0.73.0** · Android version code **95** · **73,255,700 bytes**
+
+[APK SHA-256 checksum](Alice-AI-Android-0.73.0.apk.sha256)
+
+`bbb1235142dbf5b1a9b54358351c40a5e2ffa768603af915f7d5075e03630e42`
 
 ## Alice AI 0.69.0 — embedding, image-runtime and privacy fixes
 
