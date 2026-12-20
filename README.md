@@ -1,8 +1,21 @@
 # Alice AI for Android
 
-[Download Alice AI 0.79.1 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.79.1.apk)
+[Download Alice AI 0.80.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.80.0.apk)
 
 Open the downloaded APK on your phone or tablet to install it. Models are downloaded separately inside Alice AI.
+
+## Alice AI 0.80.0 — Chat workspace for phones and tablets
+
+Install over 0.79.1 on ARM64 Android 8.0 or later. The app keeps the same debug signing certificate and requested permissions. Your existing chats, models and memory stay on the device.
+
+- **Switch chats.** Tap the sidebar button to search by title or message on a phone. On a tablet, collapse the sidebar to make more room. Alice keeps temporary drafts for up to 16 existing conversations while you switch between them.
+- **Write a prompt.** Tap the composer for model and thinking controls. On narrow screens, use the plus menu for thinking settings. Long-press a previous question and choose **Edit in composer** to revise it as a new message.
+- **Open a tool.** Type `/` to see shortcuts such as `/model`, `/effort`, `/memory` and `/web`. Web search requires a submitted query.
+- **Read replies.** Use **Copy code** to copy a code block by itself. Code is displayed locally and never executed. Tap **Worked for** to see generation details, or use the down arrow to return to the latest reply.
+
+All 588 automated tests passed, including eight new chat workspace tests. Android lint reported 0 errors and 102 warnings. Testing used simulated Android devices and model generation. Physical device testing remains outstanding.
+
+[SHA-256 checksum](Alice-AI-Android-0.80.0.apk.sha256) · 73,383,072 bytes · Version code 103
 
 ## Alice AI 0.79.1 — Repeated answers in chat
 
