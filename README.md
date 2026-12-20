@@ -1,8 +1,22 @@
 # Alice AI for Android
 
-[Download Alice AI 0.78.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.78.0.apk)
+[Download Alice AI 0.79.1 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.79.1.apk)
 
 Open the downloaded APK on your phone or tablet to install it. Models are downloaded separately inside Alice AI.
+
+## Alice AI 0.79.1 — Repeated answers in chat
+
+Install this update over 0.78.0 or 0.79.0 on ARM64 Android 8.0 or newer. It keeps the same app ID, debug signing certificate and requested permissions.
+
+- Alice now separates the latest request from earlier messages. While a reply matches a recent answer, Alice holds the matching text back from the chat and voice stream.
+- If Alice detects a copy in response to a different question, it retries once without the full transcript or recalled memories. It keeps the current instructions and can keep a follow-up topic or selected option. Tap the context details to see when a retry happened.
+- If the model repeats the answer again, Alice stops and keeps your question available for **Retry**. You can still ask Alice to repeat a reply. Similar questions with identical answers can trigger a retry, and some paraphrases may slip through.
+
+This build also includes the 0.79.0 interface refresh. Home brings together voice, search, media, projects and device resources. Tap the chat composer for extra controls or a speed or context measurement for details. Tablets get side navigation and two-column layouts.
+
+All 580 automated tests passed, including eight new tests for repeated answers. Android lint reported 0 errors and 105 warnings. Testing used simulated generation. Physical device testing with downloaded models remains outstanding.
+
+[SHA-256 checksum](Alice-AI-Android-0.79.1.apk.sha256) · 73,355,197 bytes · Version code 102
 
 ## Alice AI 0.78.0 — On-device memory learning
 
