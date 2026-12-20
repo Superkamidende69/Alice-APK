@@ -1,8 +1,21 @@
 # Alice AI for Android
 
-[Download Alice AI 0.75.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.75.0.apk)
+[Download Alice AI 0.77.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.77.0.apk)
 
 Open the downloaded APK on your phone or tablet to install it. Models are downloaded separately inside Alice AI.
+
+## Alice AI 0.77.0 — Projects and checklists
+
+Install this ARM64 update over 0.75.0 or 0.76.0 on Android 8.0 or later. It uses the same debug signing certificate and requested permissions.
+
+- Open **Projects** from Home or Chats. Tap **New** to start a project with a name and first step. Existing chat checklists appear in their memory space.
+- Search titles and steps, pin projects, and switch between **Open** and **Finished**. Tap a card to resume the original conversation and review the checklist. Paused chats and archived spaces stay hidden.
+- This build includes the 0.76.0 checklist upgrade. Try “Add step: test offline voice”, “Show steps”, “Prioritize step 2”, “Finish step 2” or “Reopen step 2”. Each chat can track 12 open steps and the last 12 completed steps.
+- Project management runs offline without a language model. To copy open steps into the separate Tasks organizer, tap **Review copies for Tasks** and choose **Save tasks**.
+
+All 555 automated tests passed. Android lint reported 0 errors and 107 warnings. The tests included simulated phone and tablet layouts. Physical device testing remains outstanding.
+
+[SHA-256 checksum](Alice-AI-Android-0.77.0.apk.sha256) · 73,315,510 bytes · Version code 99
 
 ## Alice AI 0.75.0 — project summaries and conversation continuity
 
