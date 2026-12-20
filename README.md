@@ -1,8 +1,23 @@
 # Alice AI for Android
 
-[Download Alice AI 0.77.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.77.0.apk)
+[Download Alice AI 0.78.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.78.0.apk)
 
 Open the downloaded APK on your phone or tablet to install it. Models are downloaded separately inside Alice AI.
+
+## Alice AI 0.78.0 — On-device memory learning
+
+Install this update over 0.77.0 on ARM64 Android 8.0 or later. It uses the same debug signing certificate and requests the same permissions.
+
+- Open **Settings → Memory & context → Learning Center** and turn on **Learn from my memory ratings**. Learning is off by default. Saved memory recall must also be enabled.
+- Tap **Memory context** under a reply and choose **Rate memory**. **Helpful** raises that memory’s priority for similar questions. **Irrelevant** excludes it from saved-memory recall for the same question and lowers its priority for related questions. Recent chat messages can still mention the fact.
+- Use **Correct memory** to edit a fact or type “Correction: I live in Denver” and review before saving. Ratings alone never rewrite facts.
+- Alice can ask about one memory when its relevance is uncertain. Use the Learning Center to turn off these questions, undo ratings, pause learning or reset all ratings.
+
+A small classifier learns from up to 120 recent ratings on this device. It adjusts saved-memory selection across local models and leaves downloaded model weights unchanged. By default each chat learns separately. Enable **Recall past chats** to share feedback within the same memory space.
+
+All 567 automated tests passed, including a simulated chat that checked how feedback changed the next prompt. Android lint reported 0 errors and 107 warnings. Physical device testing remains outstanding.
+
+[SHA-256 checksum](Alice-AI-Android-0.78.0.apk.sha256) · 72,803,767 bytes · Version code 100
 
 ## Alice AI 0.77.0 — Projects and checklists
 
