@@ -1,8 +1,20 @@
 # Alice AI for Android
 
-[Download Alice AI 0.80.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.80.0.apk)
+[Download Alice AI 0.80.2 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.80.2.apk)
 
 Open the downloaded APK on your phone or tablet to install it. Models are downloaded separately inside Alice AI.
+
+## Alice AI 0.80.2 — Chat reply reliability
+
+Install this ARM64 build on Android 8.0 or newer. It uses the same package ID and signing certificate as 0.80.0.
+
+- Alice holds back common grading comments and retries once with a fresh prompt. If the retry also fails, the question stays available for **Retry**.
+- Stopping answer review keeps the completed first draft. Review decisions such as “Final answer: KEEP” stay private.
+- Alice skips detected grading comments when preparing follow-up context. Simple greetings use a single model pass.
+
+All 604 automated tests passed. Android lint reported zero errors and 102 existing warnings. The tests used simulated model output. The reply filter uses wording patterns and may miss unusual phrasing.
+
+[SHA-256 checksum](Alice-AI-Android-0.80.2.apk.sha256) · 72,827,883 bytes · Version code 105
 
 ## Alice AI 0.80.0 — Chat workspace for phones and tablets
 
