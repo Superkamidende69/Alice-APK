@@ -1,8 +1,21 @@
 # Alice AI for Android
 
-[Download Alice AI 0.80.2 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.80.2.apk)
+[Download Alice AI 0.82.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.82.0.apk)
 
 Open the downloaded APK on your phone or tablet to install it. Models are downloaded separately inside Alice AI.
+
+## Alice AI 0.82.0 — Assistant identity
+
+Open **Settings → Assistant → Identity** to edit the assistant name and creator credit. The fields start with Alice and Kami from Darkstorm Servers. Tap **Save** to enable the profile.
+
+- Ask “Tell me about yourself” or “Who made you?” in chat or Live Voice. Alice answers straight from the saved profile, even with no chat model selected.
+- Ask “Which model are you running?” to see the selected model. When automatic routing is on, Alice identifies the selected fallback.
+- Custom instructions default to identity questions. Select **As reply preferences** for general preferences such as metric units. Tone, length, and format follow the current request when it specifies them.
+- Live Voice includes a mic-level waveform, a visible mic status, and a transcript that appears beside the waveform on tablets.
+
+The signed APK supports ARM64 devices on Android 8.0 or newer. All 20 targeted tests passed on simulated Android. Lint reported zero errors and 102 existing warnings.
+
+[SHA-256 checksum](Alice-AI-Android-0.82.0.apk.sha256) · 72,827,887 bytes · Version code 108
 
 ## Alice AI 0.80.2 — Chat reply reliability
 
