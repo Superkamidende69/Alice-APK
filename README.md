@@ -1,8 +1,18 @@
 # Alice AI for Android
 
-[Download Alice AI 0.82.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.82.0.apk)
+[Download Alice AI 0.83.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.83.0.apk)
 
 Open the downloaded APK on your phone or tablet to install it. Models are downloaded separately inside Alice AI.
+
+## Alice AI 0.83.0 — Focus for Live Voice
+
+Focus gives Live Voice a blue ring that responds to microphone input. The screen shows whether the mic is on or paused, and the transcript stays visible above the voice controls. On tablets, the transcript sits beside the ring.
+
+[Phone preview](Alice-AI-0.83.0-Focus-Phone.png) · [Tablet preview](Alice-AI-0.83.0-Focus-Tablet.png)
+
+The signed APK supports ARM64 devices on Android 8.0 or newer. All 18 targeted tests passed on simulated Android. Lint reported zero errors and 102 existing warnings.
+
+[SHA-256 checksum](Alice-AI-Android-0.83.0.apk.sha256) · 72,827,887 bytes · Version code 109
 
 ## Alice AI 0.82.0 — Assistant identity
 
