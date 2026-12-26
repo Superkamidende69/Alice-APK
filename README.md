@@ -1,8 +1,16 @@
 # Alice AI for Android
 
-[Download Alice AI 0.85.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.85.0.apk)
+[Download Alice AI 0.85.1 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.85.1.apk)
 
 Open the downloaded APK on your phone or tablet to install it. Models are downloaded separately inside Alice AI.
+
+## Alice AI 0.85.1 — Model dropdown in chat
+
+Tap the model name in the message box to switch between installed models. The current model is marked in the dropdown, and your conversation and unsent draft stay in place. On compact screens, tap the chat title to open the same picker. Choose **Open model library** when you want to browse or manage models.
+
+The signed APK supports ARM64 devices on Android 8.0 or newer. All 32 targeted tests passed on simulated Android.
+
+[SHA-256 checksum](Alice-AI-Android-0.85.1.apk.sha256) · 72,847,118 bytes · Version code 114
 
 ## Alice AI 0.85.0 — Model benchmarks and Android actions
 
