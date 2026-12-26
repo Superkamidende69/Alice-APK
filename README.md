@@ -1,8 +1,18 @@
 # Alice AI for Android
 
-[Download Alice AI 0.85.1 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.85.1.apk)
+[Download Alice AI 0.86.1 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.86.1.apk)
 
 Open the downloaded APK on your phone or tablet to install it. Models are downloaded separately inside Alice AI.
+
+## Alice AI 0.86.1 — Context benchmarks and model comparisons
+
+Open an installed GGUF model and tap **Test context sizes**. Alice runs a fixed short prompt at supported sizes up to 4,096 tokens and reports load time, time to first visible text, output rate, and sampled RAM. Chat settings stay in place until you tap **Use** on a result. Applying a result saves the context size and its benchmark. The short prompt does not measure performance with a full context window.
+
+Open **Models → Library → Compare models** for side-by-side results from two installed models. Prioritize first-text speed, output rate, or lower sampled RAM, then apply the recommendation if it suits your needs.
+
+The signed APK supports ARM64 devices on Android 8.0 or newer. All 41 targeted tests passed on simulated Android.
+
+[SHA-256 checksum](Alice-AI-Android-0.86.1.apk.sha256) · 72,863,502 bytes · Version code 116
 
 ## Alice AI 0.85.1 — Model dropdown in chat
 
