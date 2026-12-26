@@ -1,8 +1,20 @@
 # Alice AI for Android
 
-[Download Alice AI 0.83.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.83.0.apk)
+[Download Alice AI 0.85.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.85.0.apk)
 
 Open the downloaded APK on your phone or tablet to install it. Models are downloaded separately inside Alice AI.
+
+## Alice AI 0.85.0 — Model benchmarks and Android actions
+
+Open an installed model and tap **Run on-device test**. The redesigned benchmark shows the current test stage, then groups load time, time to first visible text, output speed, and memory samples into a report you can copy. The fixed prompt makes new runs easier to compare. Older runs are labeled separately.
+
+[Benchmark preview with sample data](Alice-AI-0.85.0-Benchmark-Preview.png)
+
+This build also includes the Android assistant shortcut to Live Voice, reviewed timer and reminder actions, and calendar drafts. Alice hands timers to Clock and opens calendar drafts for you to save in Calendar.
+
+The signed APK supports ARM64 devices on Android 8.0 or newer. All 27 targeted benchmark and routing tests passed on simulated Android. Speed and memory readings depend on your device and model.
+
+[SHA-256 checksum](Alice-AI-Android-0.85.0.apk.sha256) · 72,845,386 bytes · Version code 113
 
 ## Alice AI 0.83.0 — Focus for Live Voice
 
