@@ -24,7 +24,7 @@ Open **Voice settings** and turn on **Interrupt by speaking**. With Android 13 o
 
 The signed ARM64 APK supports Android 8.0 or newer. All 25 targeted simulated Android tests passed. Headset behavior and interruption latency still need physical-device verification.
 
-[SHA-256 checksum](Alice-AI-Android-0.88.0.apk.sha256) · 72,863,502 bytes · Version code 120
+72,863,502 bytes · Version code 120
 
 ## Alice AI 0.87.2 — Smoother Live Voice timing
 
@@ -32,7 +32,7 @@ With **Start speaking early** enabled, the first phrase can still play as soon a
 
 The signed APK supports ARM64 devices on Android 8.0 or newer. All 41 targeted tests passed on simulated Android. Actual pause lengths still need testing on a physical device.
 
-[SHA-256 checksum](Alice-AI-Android-0.87.2.apk.sha256) · 72,863,502 bytes · Version code 119
+72,863,502 bytes · Version code 119
 
 ## Alice AI 0.87.1 — Live Voice with downloaded chat models
 
@@ -40,7 +40,7 @@ Select an installed chat model and open **Live Voice**. With a standard chat mod
 
 The signed APK supports ARM64 devices on Android 8.0 or newer. Standard Live Voice requires Android 12 or newer and an installed offline recognizer. All 56 targeted tests passed on simulated Android.
 
-[SHA-256 checksum](Alice-AI-Android-0.87.1.apk.sha256) · 72,863,502 bytes · Version code 118
+72,863,502 bytes · Version code 118
 
 ## Alice AI 0.87.0 — Faster, cleaner Live Voice
 
@@ -48,7 +48,7 @@ Alice warms up the offline speech engine when you open Live Voice. With **Start 
 
 The signed APK supports ARM64 devices on Android 8.0 or newer. All 51 targeted tests passed on simulated Android. The change in latency has yet to be measured on a physical device.
 
-[SHA-256 checksum](Alice-AI-Android-0.87.0.apk.sha256) · 72,863,502 bytes · Version code 117
+72,863,502 bytes · Version code 117
 
 ## Alice AI 0.86.1 — Context benchmarks and model comparisons
 
@@ -58,7 +58,7 @@ Open **Models → Library → Compare models** for side-by-side results from two
 
 The signed APK supports ARM64 devices on Android 8.0 or newer. All 41 targeted tests passed on simulated Android.
 
-[SHA-256 checksum](Alice-AI-Android-0.86.1.apk.sha256) · 72,863,502 bytes · Version code 116
+72,863,502 bytes · Version code 116
 
 ## Alice AI 0.85.1 — Model dropdown in chat
 
@@ -66,7 +66,7 @@ Tap the model name in the message box to switch between installed models. The cu
 
 The signed APK supports ARM64 devices on Android 8.0 or newer. All 32 targeted tests passed on simulated Android.
 
-[SHA-256 checksum](Alice-AI-Android-0.85.1.apk.sha256) · 72,847,118 bytes · Version code 114
+72,847,118 bytes · Version code 114
 
 ## Alice AI 0.85.0 — Model benchmarks and Android actions
 
@@ -78,7 +78,7 @@ This build also includes the Android assistant shortcut to Live Voice, reviewed 
 
 The signed APK supports ARM64 devices on Android 8.0 or newer. All 27 targeted benchmark and routing tests passed on simulated Android. Speed and memory readings depend on your device and model.
 
-[SHA-256 checksum](Alice-AI-Android-0.85.0.apk.sha256) · 72,845,386 bytes · Version code 113
+72,845,386 bytes · Version code 113
 
 ## Alice AI 0.83.0 — Focus for Live Voice
 
@@ -88,7 +88,7 @@ Focus gives Live Voice a blue ring that responds to microphone input. The screen
 
 The signed APK supports ARM64 devices on Android 8.0 or newer. All 18 targeted tests passed on simulated Android. Lint reported zero errors and 102 existing warnings.
 
-[SHA-256 checksum](Alice-AI-Android-0.83.0.apk.sha256) · 72,827,887 bytes · Version code 109
+72,827,887 bytes · Version code 109
 
 ## Alice AI 0.82.0 — Assistant identity
 
@@ -101,7 +101,7 @@ Open **Settings → Assistant → Identity** to edit the assistant name and crea
 
 The signed APK supports ARM64 devices on Android 8.0 or newer. All 20 targeted tests passed on simulated Android. Lint reported zero errors and 102 existing warnings.
 
-[SHA-256 checksum](Alice-AI-Android-0.82.0.apk.sha256) · 72,827,887 bytes · Version code 108
+72,827,887 bytes · Version code 108
 
 ## Alice AI 0.80.2 — Chat reply reliability
 
@@ -113,7 +113,7 @@ Install this ARM64 build on Android 8.0 or newer. It uses the same package ID an
 
 All 604 automated tests passed. Android lint reported zero errors and 102 existing warnings. The tests used simulated model output. The reply filter uses wording patterns and may miss unusual phrasing.
 
-[SHA-256 checksum](Alice-AI-Android-0.80.2.apk.sha256) · 72,827,883 bytes · Version code 105
+72,827,883 bytes · Version code 105
 
 ## Alice AI 0.80.0 — Chat workspace for phones and tablets
 
@@ -126,7 +126,7 @@ Install over 0.79.1 on ARM64 Android 8.0 or later. The app keeps the same debug 
 
 All 588 automated tests passed, including eight new chat workspace tests. Android lint reported 0 errors and 102 warnings. Testing used simulated Android devices and model generation. Physical device testing remains outstanding.
 
-[SHA-256 checksum](Alice-AI-Android-0.80.0.apk.sha256) · 73,383,072 bytes · Version code 103
+73,383,072 bytes · Version code 103
 
 ## Alice AI 0.79.1 — Repeated answers in chat
 
@@ -140,7 +140,7 @@ This build also includes the 0.79.0 interface refresh. Home brings together voic
 
 All 580 automated tests passed, including eight new tests for repeated answers. Android lint reported 0 errors and 105 warnings. Testing used simulated generation. Physical device testing with downloaded models remains outstanding.
 
-[SHA-256 checksum](Alice-AI-Android-0.79.1.apk.sha256) · 73,355,197 bytes · Version code 102
+73,355,197 bytes · Version code 102
 
 ## Alice AI 0.78.0 — On-device memory learning
 
@@ -155,7 +155,7 @@ A small classifier learns from up to 120 recent ratings on this device. It adjus
 
 All 567 automated tests passed, including a simulated chat that checked how feedback changed the next prompt. Android lint reported 0 errors and 107 warnings. Physical device testing remains outstanding.
 
-[SHA-256 checksum](Alice-AI-Android-0.78.0.apk.sha256) · 72,803,767 bytes · Version code 100
+72,803,767 bytes · Version code 100
 
 ## Alice AI 0.77.0 — Projects and checklists
 
@@ -168,7 +168,7 @@ Install this ARM64 update over 0.75.0 or 0.76.0 on Android 8.0 or later. It uses
 
 All 555 automated tests passed. Android lint reported 0 errors and 107 warnings. The tests included simulated phone and tablet layouts. Physical device testing remains outstanding.
 
-[SHA-256 checksum](Alice-AI-Android-0.77.0.apk.sha256) · 73,315,510 bytes · Version code 99
+73,315,510 bytes · Version code 99
 
 ## Alice AI 0.75.0 — project summaries and conversation continuity
 
@@ -183,7 +183,7 @@ The summary relies on explicit statements and can miss informal wording. Paused 
 
 All 537 automated tests passed. Android lint reported 0 errors and 107 warnings. Testing used Robolectric and simulated generation. Physical device testing remains outstanding.
 
-[SHA-256 checksum](Alice-AI-Android-0.75.0.apk.sha256) · 73,282,669 bytes · Version code 97
+73,282,669 bytes · Version code 97
 
 ## Alice AI 0.73.0 — automatic model routing
 
@@ -206,7 +206,6 @@ All 520 automated tests passed, including 12 routing tests. Android lint reporte
 
 Version **0.73.0** · Android version code **95** · **73,255,700 bytes**
 
-[APK SHA-256 checksum](Alice-AI-Android-0.73.0.apk.sha256)
 
 `bbb1235142dbf5b1a9b54358351c40a5e2ffa768603af915f7d5075e03630e42`
 
