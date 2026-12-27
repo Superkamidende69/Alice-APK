@@ -72,7 +72,6 @@ The signed APK supports ARM64 devices on Android 8.0 or newer. All 32 targeted t
 
 Open an installed model and tap **Run on-device test**. The redesigned benchmark shows the current test stage, then groups load time, time to first visible text, output speed, and memory samples into a report you can copy. The fixed prompt makes new runs easier to compare. Older runs are labeled separately.
 
-[Benchmark preview with sample data](Alice-AI-0.85.0-Benchmark-Preview.png)
 
 This build also includes the Android assistant shortcut to Live Voice, reviewed timer and reminder actions, and calendar drafts. Alice hands timers to Clock and opens calendar drafts for you to save in Calendar.
 
@@ -84,7 +83,6 @@ The signed APK supports ARM64 devices on Android 8.0 or newer. All 27 targeted b
 
 Focus gives Live Voice a blue ring that responds to microphone input. The screen shows whether the mic is on or paused, and the transcript stays visible above the voice controls. On tablets, the transcript sits beside the ring.
 
-[Phone preview](Alice-AI-0.83.0-Focus-Phone.png) · [Tablet preview](Alice-AI-0.83.0-Focus-Tablet.png)
 
 The signed APK supports ARM64 devices on Android 8.0 or newer. All 18 targeted tests passed on simulated Android. Lint reported zero errors and 102 existing warnings.
 
@@ -432,7 +430,6 @@ Navigation stays visible inside models, settings and chat history, and adapts wh
 
 Existing local models, chats, memory, tools, voice, image generation, downloads, Stop controls and background work are retained. Models are downloaded separately. Install this APK over the existing Alice AI app.
 
-Optional rendered previews: [Phone Home](Alice-AI-0.59.0-Phone.png) · [Tablet Tools](Alice-AI-0.59.0-Tablet.png)
 
 **Validation:** all **349 automated tests passed**, including the existing feature suites and new navigation, state recovery, settings, compact-layout and tablet-column checks. Native phone/tablet renders were inspected. Original signing identity, APK ZIP integrity and 16-KiB alignment passed. Physical-device layout, keyboard/insets, accessibility and background behavior still need device testing.
 
