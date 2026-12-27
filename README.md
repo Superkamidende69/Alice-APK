@@ -1,8 +1,16 @@
 # Alice AI for Android
 
-[Download Alice AI 0.86.1 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.86.1.apk)
+[Download Alice AI 0.87.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.87.0.apk)
 
 Open the downloaded APK on your phone or tablet to install it. Models are downloaded separately inside Alice AI.
+
+## Alice AI 0.87.0 — Faster, cleaner Live Voice
+
+Alice warms up the offline speech engine when you open Live Voice. With **Start speaking early** enabled, it can start at a natural pause while the rest of the reply is still generating. Playback reads link names and skips raw URLs, Markdown markers, and fenced code. The full reply is available in the transcript.
+
+The signed APK supports ARM64 devices on Android 8.0 or newer. All 51 targeted tests passed on simulated Android. The change in latency has yet to be measured on a physical device.
+
+[SHA-256 checksum](Alice-AI-Android-0.87.0.apk.sha256) · 72,863,502 bytes · Version code 117
 
 ## Alice AI 0.86.1 — Context benchmarks and model comparisons
 
