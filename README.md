@@ -1,8 +1,16 @@
 # Alice AI for Android
 
-[Download Alice AI 0.87.1 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.87.1.apk)
+[Download Alice AI 0.87.2 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.87.2.apk)
 
 Open the downloaded APK on your phone or tablet to install it. Models are downloaded separately inside Alice AI.
+
+## Alice AI 0.87.2 — Smoother Live Voice timing
+
+With **Start speaking early** enabled, the first phrase can still play as soon as it is ready. Alice groups waiting sentences into one utterance to preserve natural punctuation pauses. With a Piper voice pack, the next audio clip is prepared while the current clip plays.
+
+The signed APK supports ARM64 devices on Android 8.0 or newer. All 41 targeted tests passed on simulated Android. Actual pause lengths still need testing on a physical device.
+
+[SHA-256 checksum](Alice-AI-Android-0.87.2.apk.sha256) · 72,863,502 bytes · Version code 119
 
 ## Alice AI 0.87.1 — Live Voice with downloaded chat models
 
