@@ -1,8 +1,16 @@
 # Alice AI for Android
 
-[Download Alice AI 0.87.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.87.0.apk)
+[Download Alice AI 0.87.1 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.87.1.apk)
 
 Open the downloaded APK on your phone or tablet to install it. Models are downloaded separately inside Alice AI.
+
+## Alice AI 0.87.1 — Live Voice with downloaded chat models
+
+Select an installed chat model and open **Live Voice**. With a standard chat model, Alice uses Android’s offline speech recognition, sends the transcript to the chat model, and reads the reply with your selected voice. Omni audio settings apply only when the matching model is selected and its add-on is installed.
+
+The signed APK supports ARM64 devices on Android 8.0 or newer. Standard Live Voice requires Android 12 or newer and an installed offline recognizer. All 56 targeted tests passed on simulated Android.
+
+[SHA-256 checksum](Alice-AI-Android-0.87.1.apk.sha256) · 72,863,502 bytes · Version code 118
 
 ## Alice AI 0.87.0 — Faster, cleaner Live Voice
 
