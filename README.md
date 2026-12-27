@@ -1,8 +1,16 @@
 # Alice AI for Android
 
-[Download Alice AI 0.87.2 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.87.2.apk)
+[Download Alice AI 0.88.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.88.0.apk)
 
 Open the downloaded APK on your phone or tablet to install it. Models are downloaded separately inside Alice AI.
+
+## Alice AI 0.88.0 — Interrupt Live Voice by speaking
+
+Open **Voice settings** and turn on **Interrupt by speaking**. With Android 13 or newer, an installed offline speech recognizer, and a supported headset, speak during a reply to pause playback and start a follow-up. Alice filters recognized speech that matches its reply. **Interrupt & talk** is available for speakers, Omni audio, and unsupported audio routes.
+
+The signed ARM64 APK supports Android 8.0 or newer. All 25 targeted simulated Android tests passed. Headset behavior and interruption latency still need physical-device verification.
+
+[SHA-256 checksum](Alice-AI-Android-0.88.0.apk.sha256) · 72,863,502 bytes · Version code 120
 
 ## Alice AI 0.87.2 — Smoother Live Voice timing
 
