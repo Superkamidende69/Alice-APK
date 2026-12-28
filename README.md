@@ -1,8 +1,18 @@
 # Alice AI for Android
 
-[Download Alice AI 0.92.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.92.0.apk)
+[Download Alice AI 0.94.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.94.0.apk)
 
 Open the downloaded APK on your phone or tablet to install it. Models are downloaded separately inside Alice AI.
+
+## Alice AI 0.94.0 — Project documents in chat
+
+Use **+ → Attach document collection** to link a collection to a chat. Alice searches that collection offline for answers and follow-ups. Tap a citation to open its passage and PDF page. Change the collection under **Chat options → Project documents**.
+
+This APK also includes **Balanced, Battery Saver, and Performance** profiles and the **Worked for** timing breakdown from 0.93.0. Find the profiles under **Settings → Chat & display**.
+
+The signed APK supports ARM64 devices running Android 8.0 or later. All 46 targeted tests passed, including scoped document search and citation lookup.
+
+[SHA-256 checksum](Alice-AI-Android-0.94.0.apk.sha256) · 72,879,886 bytes · Version code 126
 
 ## Alice AI 0.92.0 — Agent progress and recovery
 
@@ -16,7 +26,7 @@ This update includes the preceding improvements:
 
 The signed APK supports ARM64 Android devices running Android 8.0 or later. All 64 targeted tests passed for this build. Background agent interruptions still need physical-device testing.
 
-[SHA-256 checksum](Alice-AI-Android-0.92.0.apk.sha256) · 72,879,886 bytes · Version code 124
+72,879,886 bytes · Version code 124
 
 ## Alice AI 0.88.0 — Interrupt Live Voice by speaking
 
