@@ -1,8 +1,18 @@
 # Alice AI for Android
 
-[Download Alice AI 0.95.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.95.0.apk)
+[Download Alice AI 0.95.1 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.95.1.apk)
 
 Open the downloaded APK on your phone or tablet to install it. Models are downloaded separately inside Alice AI.
+
+## Alice AI 0.95.1 — Live token speeds
+
+Chat shows live and average tokens per second above the composer during model generation. Live Voice shows both in the transcript header. The counters also work with the reply activity rows hidden. The final average is available after each completed reply.
+
+Use **Settings → Chat & display → Show token output speed** to control the meters. The signed APK supports ARM64 devices running Android 8.0 or later.
+
+All 67 targeted automated tests passed.
+
+[SHA-256 checksum](Alice-AI-Android-0.95.1.apk.sha256) · 72,879,886 bytes · Version code 128
 
 ## Alice AI 0.95.0 — Reply activity in Chat and Live Voice
 
@@ -12,7 +22,7 @@ To hide the activity rows, turn off **Show reply activity in chat and Live Voice
 
 The signed APK supports ARM64 devices running Android 8.0 or later. All 65 targeted automated tests passed, including reply activity, draft separation, and voice playback.
 
-[SHA-256 checksum](Alice-AI-Android-0.95.0.apk.sha256) · 73,498,099 bytes · Version code 127
+73,498,099 bytes · Version code 127
 
 ## Alice AI 0.94.0 — Project documents in chat
 
