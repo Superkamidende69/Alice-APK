@@ -1,8 +1,18 @@
 # Alice AI for Android
 
-[Download Alice AI 0.94.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.94.0.apk)
+[Download Alice AI 0.95.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.95.0.apk)
 
 Open the downloaded APK on your phone or tablet to install it. Models are downloaded separately inside Alice AI.
+
+## Alice AI 0.95.0 — Reply activity in Chat and Live Voice
+
+Chat and Live Voice show an animated indicator with the current stage and elapsed time. The activity stays above the completed reply. Tap it to expand timings and any draft the local model provided, or tap again to collapse it. Voice reads the final answer.
+
+To hide the activity rows, turn off **Show reply activity in chat and Live Voice** in **Settings → Chat & display**.
+
+The signed APK supports ARM64 devices running Android 8.0 or later. All 65 targeted automated tests passed, including reply activity, draft separation, and voice playback.
+
+[SHA-256 checksum](Alice-AI-Android-0.95.0.apk.sha256) · 73,498,099 bytes · Version code 127
 
 ## Alice AI 0.94.0 — Project documents in chat
 
@@ -12,7 +22,7 @@ This APK also includes **Balanced, Battery Saver, and Performance** profiles and
 
 The signed APK supports ARM64 devices running Android 8.0 or later. All 46 targeted tests passed, including scoped document search and citation lookup.
 
-[SHA-256 checksum](Alice-AI-Android-0.94.0.apk.sha256) · 72,879,886 bytes · Version code 126
+72,879,886 bytes · Version code 126
 
 ## Alice AI 0.92.0 — Agent progress and recovery
 
