@@ -1,8 +1,18 @@
 # Alice AI for Android
 
-[Download Alice AI 0.99.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.99.0.apk)
+[Download Alice AI 0.100.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.100.0.apk)
 
 Open the downloaded APK on your phone or tablet to install it. Models are downloaded separately inside Alice AI.
+
+## Alice AI 0.100.0 — Flexible media models
+
+Ask about media now has its own model selector. Choose an installed GGUF independently from the chat and Live Voice model, import the matching `mmproj` GGUF from the model publisher, and use **Check capabilities** to verify image and WAV support on the device. Omni setup remains available for the built-in LFM3 pairs.
+
+This release adds Qwen3.5 media compatibility in the native GGUF runtime, projector pairing and validation, separate RAM checks, and clearer setup errors. Qwen3.5 0.8B Q4_K_M correctly identified red and blue test images in the rebuilt runtime.
+
+The signed APK supports ARM64 devices running Android 8.0 or later. All 52 targeted automated tests passed, and Android lint found no errors.
+
+[SHA-256 checksum](Alice-AI-Android-0.100.0.apk.sha256) · 72,896,270 bytes · Version code 133
 
 ## Alice AI 0.99.0 — Lock identity
 
