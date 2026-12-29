@@ -1,8 +1,18 @@
 # Alice AI for Android
 
-[Download Alice AI 0.95.1 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.95.1.apk)
+[Download Alice AI 0.98.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.98.0.apk)
 
 Open the downloaded APK on your phone or tablet to install it. Models are downloaded separately inside Alice AI.
+
+## Alice AI 0.98.0 — Spoken corrections in Live Voice
+
+Say “Remind me to call Sam Friday at 6 PM, actually Saturday at seven thirty PM.” The review shows Saturday at 7:30 PM. Spoken corrections work offline in English for reminders, calendar drafts, and timers. Review the revised values before confirming.
+
+This release also brings Live Voice into chat, with voice timing, **Hold reply**, and **Resume reply**. Tap the voice icon in the composer, then **Start listening**.
+
+The signed APK supports ARM64 devices running Android 8.0 or later. All 59 targeted automated tests passed.
+
+[SHA-256 checksum](Alice-AI-Android-0.98.0.apk.sha256) · 73,522,218 bytes · Version code 131
 
 ## Alice AI 0.95.1 — Live token speeds
 
@@ -12,7 +22,7 @@ Use **Settings → Chat & display → Show token output speed** to control the m
 
 All 67 targeted automated tests passed.
 
-[SHA-256 checksum](Alice-AI-Android-0.95.1.apk.sha256) · 72,879,886 bytes · Version code 128
+72,879,886 bytes · Version code 128
 
 ## Alice AI 0.95.0 — Reply activity in Chat and Live Voice
 
