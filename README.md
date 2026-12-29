@@ -1,8 +1,18 @@
 # Alice AI for Android
 
-[Download Alice AI 0.98.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.98.0.apk)
+[Download Alice AI 0.99.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.99.0.apk)
 
 Open the downloaded APK on your phone or tablet to install it. Models are downloaded separately inside Alice AI.
+
+## Alice AI 0.99.0 — Lock identity
+
+Go to **Settings → Assistant → Identity** to review the saved assistant name and creator. Turn off **Lock identity** to edit those fields, then turn it back on before saving. Personality settings and model switches leave the saved profile intact.
+
+Direct identity questions use the saved profile in Chat and Live Voice. Model questions report the selected model or the last recorded model used in the conversation.
+
+The signed APK supports ARM64 devices running Android 8.0 or later. All 81 targeted automated tests passed.
+
+[SHA-256 checksum](Alice-AI-Android-0.99.0.apk.sha256) · 72,896,270 bytes · Version code 132
 
 ## Alice AI 0.98.0 — Spoken corrections in Live Voice
 
@@ -12,7 +22,7 @@ This release also brings Live Voice into chat, with voice timing, **Hold reply**
 
 The signed APK supports ARM64 devices running Android 8.0 or later. All 59 targeted automated tests passed.
 
-[SHA-256 checksum](Alice-AI-Android-0.98.0.apk.sha256) · 73,522,218 bytes · Version code 131
+73,522,218 bytes · Version code 131
 
 ## Alice AI 0.95.1 — Live token speeds
 
