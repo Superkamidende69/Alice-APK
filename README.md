@@ -12,7 +12,7 @@ This release adds Qwen3.5 media compatibility in the native GGUF runtime, projec
 
 The signed APK supports ARM64 devices running Android 8.0 or later. All 52 targeted automated tests passed, and Android lint found no errors.
 
-[SHA-256 checksum](Alice-AI-Android-0.100.0.apk.sha256) · 72,896,270 bytes · Version code 133
+[SHA-256 checksum](Alice-AI-Android-0.100.0.apk.sha256) · 71,847,698 bytes · Version code 133
 
 ## Alice AI 0.99.0 — Lock identity
 
@@ -22,7 +22,7 @@ Direct identity questions use the saved profile in Chat and Live Voice. Model qu
 
 The signed APK supports ARM64 devices running Android 8.0 or later. All 81 targeted automated tests passed.
 
-[SHA-256 checksum](Alice-AI-Android-0.99.0.apk.sha256) · 72,896,270 bytes · Version code 132
+The previous APK has been replaced by 0.100.0 in this repository.
 
 ## Alice AI 0.98.0 — Spoken corrections in Live Voice
 
