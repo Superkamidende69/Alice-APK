@@ -1,12 +1,12 @@
 # Alice AI for Android
 
-[Download Alice AI 0.101.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.101.0.apk)
+[Download Alice AI 0.102.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.102.0.apk)
 
 Open the downloaded APK on your phone or tablet to install it. Models are downloaded separately inside Alice AI.
 
-## Alice AI 0.101.0 — Updated model routing and recovery
+## Alice AI 0.102.0 — Updated model routing and recovery
 
-Updated APK built from source commit e54b507. This replaces the previous 0.100.0 APK (version code 134).
+Updated APK built from source commit e54b507. This replaces the previous 0.100.0 APK (version code 135).
 
 Automatic routing now uses measured math, sensor tool-call, and fact-extraction ratings while respecting RAM, context, and explicit task preferences. Run the benchmark again for the new seven-check suite, then enable Automatic routing in Assistant settings. Tool checks validate sensor-call selection and JSON without executing hardware actions. Coding and writing retain the existing selection rules.
 
@@ -14,7 +14,7 @@ Also includes saved chat recovery cards, clearer model diagnostics, capability r
 
 This is a debug-signed ARM64 APK for Android 8.0 and later. The existing build completed; no further test runs were started after the request to publish. Physical-device performance has not been verified for this update.
 
-[Editable source](https://github.com/Superkamidende69/Alice-apk-source) · [SHA-256 checksum](Alice-AI-Android-0.101.0.apk.sha256)
+[Editable source](https://github.com/Superkamidende69/Alice-apk-source) · [SHA-256 checksum](Alice-AI-Android-0.102.0.apk.sha256)
 
 ## Alice AI 0.99.0 — Lock identity
 
