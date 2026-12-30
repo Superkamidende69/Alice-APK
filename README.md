@@ -1,8 +1,18 @@
 # Alice AI for Android
 
-[Download Alice AI 0.106.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/refs/heads/main/Alice-AI-Android-0.106.0.apk)
+[Download Alice AI 0.109.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/refs/heads/main/Alice-AI-Android-0.109.0.apk)
 
 Open the downloaded APK on your phone or tablet to install it. Models are downloaded separately inside Alice AI.
+
+## Alice AI 0.109.0 — Workflow controls, recovery, and model routing
+
+- Open **Tasks → Workflow controls** or **Settings → Assistant → Workflow controls** to choose an approval level, pause workflows, or review the local action history.
+- Alice checks saved records after an interrupted workflow write. A matching note or checklist item is verified without writing it again. Conflicting records can be rechecked in Task progress.
+- Run separate **Coding**, **Planning**, and **Tool execution** benchmarks from a model card. Automatic routing uses measured subject scores, prompt space, RAM, and speed. Earlier compatible benchmark scores carry over.
+
+All 76 targeted automated tests passed. The APK uses the existing debug signing key and supports ARM64 devices running Android 8.0 or later. Version code 147. Physical-device testing is pending.
+
+[Source commit](https://github.com/Superkamidende69/Alice-apk-source/commit/300fc1ea2aedc99d66d4964975fc0c33d2e5c3ae) · [SHA-256 checksum](Alice-AI-Android-0.109.0.apk.sha256)
 
 ## Alice AI 0.106.0 — Tasks, schedules, and project context
 
@@ -12,7 +22,7 @@ Open the downloaded APK on your phone or tablet to install it. Models are downlo
 
 All 26 targeted automated tests for this build passed. The APK uses the existing debug signing key and supports ARM64 devices running Android 8.0 or later. Version code 144.
 
-[Source commit](https://github.com/Superkamidende69/Alice-apk-source/commit/66ef1b9cff50519bf73a01dc33a886be2405e5f1) · [SHA-256 checksum](Alice-AI-Android-0.106.0.apk.sha256)
+[Source commit](https://github.com/Superkamidende69/Alice-apk-source/commit/66ef1b9cff50519bf73a01dc33a886be2405e5f1)
 
 ## Alice AI 0.103.5 — Compact model cards
 
