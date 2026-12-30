@@ -4,15 +4,17 @@
 
 Open the downloaded APK on your phone or tablet to install it. Models are downloaded separately inside Alice AI.
 
-## Alice AI 0.100.0 — Flexible media models
+## Alice AI 0.100.0 — Updated model routing and recovery
 
-Ask about media now has its own model selector. Choose an installed GGUF independently from the chat and Live Voice model, import the matching `mmproj` GGUF from the model publisher, and use **Check capabilities** to verify image and WAV support on the device. Omni setup remains available for the built-in LFM3 pairs.
+Updated APK built from source commit e54b507. This replaces the previous 0.100.0 APK (version code 133).
 
-This release adds Qwen3.5 media compatibility in the native GGUF runtime, projector pairing and validation, separate RAM checks, and clearer setup errors. Qwen3.5 0.8B Q4_K_M correctly identified red and blue test images in the rebuilt runtime.
+Automatic routing now uses measured math, sensor tool-call, and fact-extraction ratings while respecting RAM, context, and explicit task preferences. Run the benchmark again for the new seven-check suite, then enable Automatic routing in Assistant settings. Tool checks validate sensor-call selection and JSON without executing hardware actions. Coding and writing retain the existing selection rules.
 
-The signed APK supports ARM64 devices running Android 8.0 or later. All 52 targeted automated tests passed, and Android lint found no errors.
+Also includes saved chat recovery cards, clearer model diagnostics, capability routing, and the recent recovery upgrades. Scores are small fixed-task measurements, not general intelligence ratings.
 
-[SHA-256 checksum](Alice-AI-Android-0.100.0.apk.sha256) · 71,847,698 bytes · Version code 133
+This is a debug-signed ARM64 APK for Android 8.0 and later. The existing build completed; no further test runs were started after the request to publish. Physical-device performance has not been verified for this update.
+
+[Editable source](https://github.com/Superkamidende69/Alice-apk-source) · [SHA-256 checksum](Alice-AI-Android-0.100.0.apk.sha256)
 
 ## Alice AI 0.99.0 — Lock identity
 
