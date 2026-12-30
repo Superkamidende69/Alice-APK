@@ -1,18 +1,16 @@
 # Alice AI for Android
 
-[Download Alice AI 0.103.1 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.103.1.apk)
+[Download Alice AI 0.103.3 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.103.3.apk)
 
 Open the downloaded APK on your phone or tablet to install it. Models are downloaded separately inside Alice AI.
 
-## Alice AI 0.103.1 — Benchmark grading fix
+## Alice AI 0.103.3 — Flexible benchmark grading
 
-Yes/no benchmark answers now accept a trailing period. When you open an existing report, Alice recalculates its scores from the saved answers.
+Math checks accept equations and clear final answers. Reading and reasoning checks accept supported full sentences. Summary checks accept the correct option, its wording, or supported paraphrases. JSON and CSV checks accept equivalent structures. Open a saved report to apply the new grading rules to complete answers.
 
-The benchmark now has 42 checks across Math, Reading, Reasoning, Instruction Following, Tool Calling, Summarization, and Formatting. Each subject has six questions, with two at each difficulty level. Reports show the score by subject and difficulty, plus the expected and returned answers. You can run one subject or all seven. Each completed subject carries equal weight in the overall score.
+All seven grading tests passed. This debug-signed APK supports ARM64 devices running Android 8.0 or later and uses version code 139.
 
-All five benchmark grading tests passed. This debug-signed APK supports ARM64 devices running Android 8.0 or later and uses version code 137.
-
-[Source commit](https://github.com/Superkamidende69/Alice-apk-source/commit/36fc38ab955d329af3e3e9798051e21b9a29daac) · [SHA-256 checksum](Alice-AI-Android-0.103.1.apk.sha256)
+[Source commit](https://github.com/Superkamidende69/Alice-apk-source/commit/559bd741bc6533a64c21f09f0953ccbbc8e846fc) · [SHA-256 checksum](Alice-AI-Android-0.103.3.apk.sha256)
 
 ## Alice AI 0.99.0 — Lock identity
 
