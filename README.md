@@ -1,16 +1,18 @@
 # Alice AI for Android
 
-[Download Alice AI 0.103.3 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.103.3.apk)
+[Download Alice AI 0.103.5 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.103.5.apk)
 
 Open the downloaded APK on your phone or tablet to install it. Models are downloaded separately inside Alice AI.
 
-## Alice AI 0.103.3 — Flexible benchmark grading
+## Alice AI 0.103.5 — Compact model cards
 
-Math checks accept equations and clear final answers. Reading and reasoning checks accept supported full sentences. Summary checks accept the correct option, its wording, or supported paraphrases. JSON and CSV checks accept equivalent structures. Open a saved report to apply the new grading rules to complete answers.
+Model cards show benchmark scores and average token speed. Open **View benchmark report** for full results or **Model details and setup** for technical information and controls.
 
-All seven grading tests passed. This debug-signed APK supports ARM64 devices running Android 8.0 or later and uses version code 139.
+This build also gives credit for completed equations and correctly selected summaries followed by explanations. New benchmark reports retain up to 1,000 characters per answer. Rerun older results marked **Saved response clipped** to capture the full answer.
 
-[Source commit](https://github.com/Superkamidende69/Alice-apk-source/commit/559bd741bc6533a64c21f09f0953ccbbc8e846fc) · [SHA-256 checksum](Alice-AI-Android-0.103.3.apk.sha256)
+The model card UI check and eight benchmark grading tests passed. The debug-signed APK supports ARM64 devices running Android 8.0 or later and uses version code 141.
+
+[Source commit](https://github.com/Superkamidende69/Alice-apk-source/commit/dfbcf3818eeff48034faabefedb54c68e7859741) · [SHA-256 checksum](Alice-AI-Android-0.103.5.apk.sha256)
 
 ## Alice AI 0.99.0 — Lock identity
 
