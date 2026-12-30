@@ -1,8 +1,18 @@
 # Alice AI for Android
 
-[Download Alice AI 0.103.5 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/main/Alice-AI-Android-0.103.5.apk)
+[Download Alice AI 0.106.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/refs/heads/main/Alice-AI-Android-0.106.0.apk)
 
 Open the downloaded APK on your phone or tablet to install it. Models are downloaded separately inside Alice AI.
+
+## Alice AI 0.106.0 — Tasks, schedules, and project context
+
+- Create and manage persistent tasks from chat. Review progress, approve steps, retry failures, or cancel tasks from the task panel.
+- Schedule local workflows with Android alarms and reminder events.
+- Bring linked notes and relevant unfinished tasks into chat context. See which sources Alice used.
+
+All 26 targeted automated tests for this build passed. The APK uses the existing debug signing key and supports ARM64 devices running Android 8.0 or later. Version code 144.
+
+[Source commit](https://github.com/Superkamidende69/Alice-apk-source/commit/66ef1b9cff50519bf73a01dc33a886be2405e5f1) · [SHA-256 checksum](Alice-AI-Android-0.106.0.apk.sha256)
 
 ## Alice AI 0.103.5 — Compact model cards
 
@@ -12,7 +22,7 @@ This build also gives credit for completed equations and correctly selected summ
 
 The model card UI check and eight benchmark grading tests passed. The debug-signed APK supports ARM64 devices running Android 8.0 or later and uses version code 141.
 
-[Source commit](https://github.com/Superkamidende69/Alice-apk-source/commit/dfbcf3818eeff48034faabefedb54c68e7859741) · [SHA-256 checksum](Alice-AI-Android-0.103.5.apk.sha256)
+[Source commit](https://github.com/Superkamidende69/Alice-apk-source/commit/dfbcf3818eeff48034faabefedb54c68e7859741)
 
 ## Alice AI 0.99.0 — Lock identity
 
