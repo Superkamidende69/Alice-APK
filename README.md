@@ -1,8 +1,17 @@
 # Alice AI for Android
 
-[Download Alice AI 0.109.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/refs/heads/main/Alice-AI-Android-0.109.0.apk)
+[Download Alice AI 0.111.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/refs/heads/main/Alice-AI-Android-0.111.0.apk)
 
 Open the downloaded APK on your phone or tablet to install it. Models are downloaded separately inside Alice AI.
+
+## Alice AI 0.111.0 — Janus-Pro and the workflow builder
+
+- In **Models → Browse**, open the Janus-Pro repository and download **Janus-Pro-1B.Q2_K.gguf** for local chat. For photo questions, select Janus-Pro and import **Janus-Pro-1B.mmproj-Q8_0.gguf** in **Camera & media → Projector & compatibility**. Image generation requires an export with separate generation weights. [Model files](https://huggingface.co/Websitedeveloper/Janus-Pro-1B-GGUF)
+- Open **Tasks → New workflow** or type `/workflow` in chat to build and reorder steps. **Duplicate workflow** creates a fresh editable plan.
+
+The release build passed 42 of 43 targeted Android tests. One model-card display assertion failed. The Janus template check passed against the Q2_K file header, and physical-device inference is still unverified. The APK supports ARM64 devices running Android 8.0 or later and uses version code 149.
+
+[Source commit](https://github.com/Superkamidende69/Alice-apk-source/commit/393a0edbe7d9b70d2ac3a6619021b526cbd1543c) · [SHA-256 checksum](Alice-AI-Android-0.111.0.apk.sha256)
 
 ## Alice AI 0.109.0 — Workflow controls, recovery, and model routing
 
@@ -12,7 +21,7 @@ Open the downloaded APK on your phone or tablet to install it. Models are downlo
 
 All 76 targeted automated tests passed. The APK uses the existing debug signing key and supports ARM64 devices running Android 8.0 or later. Version code 147. Physical-device testing is pending.
 
-[Source commit](https://github.com/Superkamidende69/Alice-apk-source/commit/300fc1ea2aedc99d66d4964975fc0c33d2e5c3ae) · [SHA-256 checksum](Alice-AI-Android-0.109.0.apk.sha256)
+[Source commit](https://github.com/Superkamidende69/Alice-apk-source/commit/300fc1ea2aedc99d66d4964975fc0c33d2e5c3ae)
 
 ## Alice AI 0.106.0 — Tasks, schedules, and project context
 
