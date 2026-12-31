@@ -1,16 +1,16 @@
 # Alice AI for Android
 
-[Download Alice AI 0.112.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/refs/heads/main/Alice-AI-Android-0.112.0.apk)
+[Download Alice AI 0.113.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/refs/heads/main/Alice-AI-Android-0.113.0.apk)
 
 Open the downloaded APK on your phone or tablet to install it. Models are downloaded separately inside Alice AI.
 
-## Alice AI 0.112.0 — Streaming replies during answer review
+## Alice AI 0.113.0 — Benchmark summaries on model cards
 
-With **Stream replies** enabled, Alice displays the first answer as it generates. Answer review can refine it after the first pass, and the review commentary stays out of chat.
+Model cards show the average score across completed benchmark categories, the top scoring category, and how many categories contributed. Full benchmark details remain available from each model's benchmark report.
 
-All 34 targeted Android tests passed. This signed APK supports ARM64 devices running Android 8.0 or later. Version code 150.
+The APK build completed successfully. No automated tests were run for this release. It is signed with the existing Alice Android signing certificate and supports ARM64 devices running Android 8.0 or later. Version code 151.
 
-[Source commit](https://github.com/Superkamidende69/Alice-apk-source/commit/720548c169c9886c8df7afe0ece59f82d25b0ba6) · [SHA-256 checksum](Alice-AI-Android-0.112.0.apk.sha256)
+[Source commit](https://github.com/Superkamidende69/Alice-apk-source/commit/ee5278a129dc46f0893d8813ee5f09e0ac973609) · [SHA-256 checksum](Alice-AI-Android-0.113.0.apk.sha256)
 
 ## Alice AI 0.111.0 — Janus-Pro and the workflow builder
 
