@@ -1,8 +1,17 @@
 # Alice AI for Android
 
-[Download Alice AI 0.114.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/refs/heads/main/Alice-AI-Android-0.114.0.apk)
+[Download Alice AI 0.116.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/refs/heads/main/Alice-AI-Android-0.116.0.apk)
 
 Open the downloaded APK on your phone or tablet to install it. Models are downloaded separately inside Alice AI.
+
+## Alice AI 0.116.0 — Offline LiteRT-LM chat and expanded model search
+
+- Run compatible LiteRT-LM text models offline on the CPU with streamed replies. In **Models → Browse → Featured models**, choose **Gemma 3 1B · LiteRT-LM**. You can also import a `.litertlm` file or paste a direct file link.
+- Browse Hugging Face by task and format. Image repositories can open in **Image models**, and text-to-speech results link to Alice’s supported offline voices, including Eva, Lisa, and Lada. Search results can include formats that require a different runtime.
+
+This signed APK supports ARM64 devices running Android 8.0 or later. Version code 154. The build and packaged runtime were verified. On-device LiteRT-LM inference remains unverified.
+
+[Source commit](https://github.com/Superkamidende69/Alice-apk-source/commit/84b518cdbcb1b33059002aa865e73f13d081d7bd) · [SHA-256 checksum](Alice-AI-Android-0.116.0.apk.sha256)
 
 ## Alice AI 0.114.0 — LFM3 Uncensored ARA media pairing
 
@@ -10,7 +19,7 @@ Alice recognizes the NeosQ LFM3 Uncensored ARA Q4_K_M, Q8_0, and BF16 GGUF files
 
 The signed APK supports ARM64 devices running Android 8.0 or later. Version code 152. The Android build succeeded; automated and physical-device multimodal tests were not run.
 
-[Source commit](https://github.com/Superkamidende69/Alice-apk-source/commit/2c02d0e16397398e3a94d9c1fca3378d0c1c91eb) · [SHA-256 checksum](Alice-AI-Android-0.114.0.apk.sha256)
+[Source commit](https://github.com/Superkamidende69/Alice-apk-source/commit/2c02d0e16397398e3a94d9c1fca3378d0c1c91eb)
 
 ## Alice AI 0.111.0 — Janus-Pro and the workflow builder
 
