@@ -1,16 +1,16 @@
 # Alice AI for Android
 
-[Download Alice AI 0.113.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/refs/heads/main/Alice-AI-Android-0.113.0.apk)
+[Download Alice AI 0.114.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/refs/heads/main/Alice-AI-Android-0.114.0.apk)
 
 Open the downloaded APK on your phone or tablet to install it. Models are downloaded separately inside Alice AI.
 
-## Alice AI 0.113.0 — Benchmark summaries on model cards
+## Alice AI 0.114.0 — LFM3 Uncensored ARA media pairing
 
-Model cards show the average score across completed benchmark categories, the top scoring category, and how many categories contributed. Full benchmark details remain available from each model's benchmark report.
+Alice recognizes the NeosQ LFM3 Uncensored ARA Q4_K_M, Q8_0, and BF16 GGUF files and offers the matching projector from the same publisher. In **Ask about media → Projector & compatibility**, tap **Download matching projector**, then **Check capabilities**. The projector enables image and WAV input and the model's speech output when the device runtime reports those capabilities. It is about 950 MB and needs additional free RAM while loaded.
 
-The APK build completed successfully. No automated tests were run for this release. It is signed with the existing Alice Android signing certificate and supports ARM64 devices running Android 8.0 or later. Version code 151.
+The signed APK supports ARM64 devices running Android 8.0 or later. Version code 152. The Android build succeeded; automated and physical-device multimodal tests were not run.
 
-[Source commit](https://github.com/Superkamidende69/Alice-apk-source/commit/ee5278a129dc46f0893d8813ee5f09e0ac973609) · [SHA-256 checksum](Alice-AI-Android-0.113.0.apk.sha256)
+[Source commit](https://github.com/Superkamidende69/Alice-apk-source/commit/2c02d0e16397398e3a94d9c1fca3378d0c1c91eb) · [SHA-256 checksum](Alice-AI-Android-0.114.0.apk.sha256)
 
 ## Alice AI 0.111.0 — Janus-Pro and the workflow builder
 
