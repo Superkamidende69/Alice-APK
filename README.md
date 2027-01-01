@@ -1,8 +1,16 @@
 # Alice AI for Android
 
-[Download Alice AI 0.117.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/refs/heads/main/Alice-AI-Android-0.117.0.apk)
+[Download Alice AI 0.118.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/refs/heads/main/Alice-AI-Android-0.118.0.apk)
 
 Open the downloaded APK on your phone or tablet to install it. Models are downloaded separately inside Alice AI.
+
+## Alice AI 0.118.0 — Hugging Face links on model cards
+
+Open a chat or image model card and choose **Open on Hugging Face** to visit the publisher’s model page. New Hugging Face downloads save the link automatically. Use **Add Hugging Face link** for an older model whose source is unavailable.
+
+This signed APK supports ARM64 devices running Android 8.0 or later. Version code 156. The build and signing certificate were verified.
+
+[Source commit](https://github.com/Superkamidende69/Alice-apk-source/commit/8207a8e9862672ee7d8be65829cbfe9f3d1e1978) · [SHA-256 checksum](Alice-AI-Android-0.118.0.apk.sha256)
 
 ## Alice AI 0.117.0 — Offline LiteRT-LM image and audio input
 
@@ -10,7 +18,7 @@ Compatible LiteRT-LM models can answer questions about photos, camera captures, 
 
 This signed APK supports ARM64 devices running Android 8.0 or later. Version code 155. The build and packaged runtime were verified. On-device image and audio inference remain unverified.
 
-[Source commit](https://github.com/Superkamidende69/Alice-apk-source/commit/f3beaa9e5e26f82af331858474beb03672988ef9) · [SHA-256 checksum](Alice-AI-Android-0.117.0.apk.sha256)
+[Source commit](https://github.com/Superkamidende69/Alice-apk-source/commit/f3beaa9e5e26f82af331858474beb03672988ef9)
 
 ## Alice AI 0.116.0 — Offline LiteRT-LM chat and expanded model search
 
