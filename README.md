@@ -1,8 +1,16 @@
 # Alice AI for Android
 
-[Download Alice AI 0.120.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/refs/heads/main/Alice-AI-Android-0.120.0.apk)
+[Download Alice AI 0.121.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/refs/heads/main/Alice-AI-Android-0.121.0.apk)
 
 Open the downloaded APK on your phone or tablet to install it. Models are downloaded separately inside Alice AI.
+
+## Alice AI 0.121.0 — Model-generated identity answers
+
+In chat and Live Voice, the selected model answers identity questions in its own words using the name and creator saved in **Settings → Assistant → Identity**. With no model selected, Alice answers from the saved profile.
+
+This signed APK supports ARM64 devices running Android 8.0 or later. Version code 159. The build and signing certificate were verified. On-device replies remain unverified.
+
+[Source commit](https://github.com/Superkamidende69/Alice-apk-source/commit/0c82c45448d1075dd736dbe82473ce115e2409c0) · [SHA-256 checksum](Alice-AI-Android-0.121.0.apk.sha256)
 
 ## Alice AI 0.120.0 — Hugging Face access checks
 
@@ -10,7 +18,7 @@ Alice checks the exact file before starting a gated model download from the cata
 
 This signed APK supports ARM64 devices running Android 8.0 or later. Version code 158. The build and signing certificate were verified.
 
-[Source commit](https://github.com/Superkamidende69/Alice-apk-source/commit/4fa36ce027fe67954a58b3991841ba2b76a50361) · [SHA-256 checksum](Alice-AI-Android-0.120.0.apk.sha256)
+[Source commit](https://github.com/Superkamidende69/Alice-apk-source/commit/4fa36ce027fe67954a58b3991841ba2b76a50361)
 
 ## Alice AI 0.119.0 — Hugging Face links in Browse
 
