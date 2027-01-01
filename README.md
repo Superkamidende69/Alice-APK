@@ -1,8 +1,18 @@
 # Alice AI for Android
 
-[Download Alice AI 0.124.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/refs/heads/main/Alice-AI-Android-0.124.0.apk)
+[Download Alice AI 0.125.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/refs/heads/main/Alice-AI-Android-0.125.0.apk)
 
 Open the downloaded APK on your phone or tablet to install it. Models are downloaded separately inside Alice AI.
+
+## Alice AI 0.125.0 — Phone and tablet redesign
+
+- Start a chat or Live Voice from Home. Shortcuts put search, media, projects and tasks alongside the active model and device resources.
+- Find settings by keyword. Browse installed models in two columns on wider tablets.
+- Updated chat, voice controls, navigation and shared screens use a black background with teal accents.
+
+This signed APK supports ARM64 devices running Android 8.0 or later. Version code 163. All 17 targeted layout and navigation tests passed. Four older test files were excluded due to compilation errors. Physical-device testing is pending.
+
+[Source commit](https://github.com/Superkamidende69/Alice-apk-source/commit/76d1a6f2dac4b770031e4814d5bb05a8b8b3795e) · [SHA-256 checksum](Alice-AI-Android-0.125.0.apk.sha256)
 
 ## Alice AI 0.124.0 — Live Voice timing and natural tool replies
 
@@ -11,7 +21,7 @@ Open the downloaded APK on your phone or tablet to install it. Models are downlo
 
 This signed APK supports ARM64 devices running Android 8.0 or later. Version code 162. Five voice timing tests and twelve calculator and clock checks passed. On-device voice latency has yet to be measured.
 
-[Source commit](https://github.com/Superkamidende69/Alice-apk-source/commit/4a9597244f7bdd39e05b95941264a9da9fa3ebd0) · [SHA-256 checksum](Alice-AI-Android-0.124.0.apk.sha256)
+[Source commit](https://github.com/Superkamidende69/Alice-apk-source/commit/4a9597244f7bdd39e05b95941264a9da9fa3ebd0)
 
 ## Alice AI 0.122.0 — Math benchmark with chat tools
 
