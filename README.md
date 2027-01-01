@@ -1,8 +1,16 @@
 # Alice AI for Android
 
-[Download Alice AI 0.118.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/refs/heads/main/Alice-AI-Android-0.118.0.apk)
+[Download Alice AI 0.119.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/refs/heads/main/Alice-AI-Android-0.119.0.apk)
 
 Open the downloaded APK on your phone or tablet to install it. Models are downloaded separately inside Alice AI.
+
+## Alice AI 0.119.0 — Hugging Face links in Browse
+
+**Open on Hugging Face** is now available before download on featured models, repository search results, and model variants in **Models → Browse**. Image model download dialogs also link to the publisher’s page.
+
+This signed APK supports ARM64 devices running Android 8.0 or later. Version code 157. The build and signing certificate were verified.
+
+[Source commit](https://github.com/Superkamidende69/Alice-apk-source/commit/cef48aef10c7734875acccfdf179e388b5f22ce7) · [SHA-256 checksum](Alice-AI-Android-0.119.0.apk.sha256)
 
 ## Alice AI 0.118.0 — Hugging Face links on model cards
 
@@ -10,7 +18,7 @@ Open a chat or image model card and choose **Open on Hugging Face** to visit the
 
 This signed APK supports ARM64 devices running Android 8.0 or later. Version code 156. The build and signing certificate were verified.
 
-[Source commit](https://github.com/Superkamidende69/Alice-apk-source/commit/8207a8e9862672ee7d8be65829cbfe9f3d1e1978) · [SHA-256 checksum](Alice-AI-Android-0.118.0.apk.sha256)
+[Source commit](https://github.com/Superkamidende69/Alice-apk-source/commit/8207a8e9862672ee7d8be65829cbfe9f3d1e1978)
 
 ## Alice AI 0.117.0 — Offline LiteRT-LM image and audio input
 
