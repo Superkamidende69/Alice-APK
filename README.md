@@ -1,8 +1,17 @@
 # Alice AI for Android
 
-[Download Alice AI 0.122.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/refs/heads/main/Alice-AI-Android-0.122.0.apk)
+[Download Alice AI 0.124.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/refs/heads/main/Alice-AI-Android-0.124.0.apk)
 
 Open the downloaded APK on your phone or tablet to install it. Models are downloaded separately inside Alice AI.
+
+## Alice AI 0.124.0 — Live Voice timing and natural tool replies
+
+- Live Voice can start at an earlier clause break. Piper can prepare one upcoming phrase while the current one plays. Holding and resuming replays the interrupted phrase and continues in order.
+- Ask for the time in New York, then say “What about London?” to get a fresh reading. After a calculation, “How did you get that?” shows the calculator’s steps. Sensor replies describe what the device can measure.
+
+This signed APK supports ARM64 devices running Android 8.0 or later. Version code 162. Five voice timing tests and twelve calculator and clock checks passed. On-device voice latency has yet to be measured.
+
+[Source commit](https://github.com/Superkamidende69/Alice-apk-source/commit/4a9597244f7bdd39e05b95941264a9da9fa3ebd0) · [SHA-256 checksum](Alice-AI-Android-0.124.0.apk.sha256)
 
 ## Alice AI 0.122.0 — Math benchmark with chat tools
 
@@ -10,7 +19,7 @@ On a model card, open **Run on-device test → Choose subject → Chat with tool
 
 This signed APK supports ARM64 devices running Android 8.0 or later. Version code 160. The build and signing certificate were verified. On-device benchmark results remain untested.
 
-[Source commit](https://github.com/Superkamidende69/Alice-apk-source/commit/192de224bc44fa2a417424b6e9c5f8e91ea4a48a) · [SHA-256 checksum](Alice-AI-Android-0.122.0.apk.sha256)
+[Source commit](https://github.com/Superkamidende69/Alice-apk-source/commit/192de224bc44fa2a417424b6e9c5f8e91ea4a48a)
 
 ## Alice AI 0.121.0 — Model-generated identity answers
 
