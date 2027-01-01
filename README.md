@@ -1,8 +1,16 @@
 # Alice AI for Android
 
-[Download Alice AI 0.121.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/refs/heads/main/Alice-AI-Android-0.121.0.apk)
+[Download Alice AI 0.122.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/refs/heads/main/Alice-AI-Android-0.122.0.apk)
 
 Open the downloaded APK on your phone or tablet to install it. Models are downloaded separately inside Alice AI.
+
+## Alice AI 0.122.0 — Math benchmark with chat tools
+
+On a model card, open **Run on-device test → Choose subject → Chat with tools · Math**. Alice runs six math questions as fresh chat turns using its local calculator and the selected model’s chat reply settings. The report shows which path answered each question and counts calculator and model results separately. The test uses a fixed model and leaves the model ratings used for automatic routing intact.
+
+This signed APK supports ARM64 devices running Android 8.0 or later. Version code 160. The build and signing certificate were verified. On-device benchmark results remain untested.
+
+[Source commit](https://github.com/Superkamidende69/Alice-apk-source/commit/192de224bc44fa2a417424b6e9c5f8e91ea4a48a) · [SHA-256 checksum](Alice-AI-Android-0.122.0.apk.sha256)
 
 ## Alice AI 0.121.0 — Model-generated identity answers
 
@@ -10,7 +18,7 @@ In chat and Live Voice, the selected model answers identity questions in its own
 
 This signed APK supports ARM64 devices running Android 8.0 or later. Version code 159. The build and signing certificate were verified. On-device replies remain unverified.
 
-[Source commit](https://github.com/Superkamidende69/Alice-apk-source/commit/0c82c45448d1075dd736dbe82473ce115e2409c0) · [SHA-256 checksum](Alice-AI-Android-0.121.0.apk.sha256)
+[Source commit](https://github.com/Superkamidende69/Alice-apk-source/commit/0c82c45448d1075dd736dbe82473ce115e2409c0)
 
 ## Alice AI 0.120.0 — Hugging Face access checks
 
