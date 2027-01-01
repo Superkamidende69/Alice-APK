@@ -1,8 +1,16 @@
 # Alice AI for Android
 
-[Download Alice AI 0.116.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/refs/heads/main/Alice-AI-Android-0.116.0.apk)
+[Download Alice AI 0.117.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/refs/heads/main/Alice-AI-Android-0.117.0.apk)
 
 Open the downloaded APK on your phone or tablet to install it. Models are downloaded separately inside Alice AI.
+
+## Alice AI 0.117.0 — Offline LiteRT-LM image and audio input
+
+Compatible LiteRT-LM models can answer questions about photos, camera captures, and short WAV clips using built-in encoders. In **Models → Browse → Featured models**, download **Gemma 4 E2B · LiteRT-LM image and audio** (about 2.6 GB). Select it in **Tools → Camera & media**, then open **Media compatibility** to check that the model loads.
+
+This signed APK supports ARM64 devices running Android 8.0 or later. Version code 155. The build and packaged runtime were verified. On-device image and audio inference remain unverified.
+
+[Source commit](https://github.com/Superkamidende69/Alice-apk-source/commit/f3beaa9e5e26f82af331858474beb03672988ef9) · [SHA-256 checksum](Alice-AI-Android-0.117.0.apk.sha256)
 
 ## Alice AI 0.116.0 — Offline LiteRT-LM chat and expanded model search
 
@@ -11,7 +19,7 @@ Open the downloaded APK on your phone or tablet to install it. Models are downlo
 
 This signed APK supports ARM64 devices running Android 8.0 or later. Version code 154. The build and packaged runtime were verified. On-device LiteRT-LM inference remains unverified.
 
-[Source commit](https://github.com/Superkamidende69/Alice-apk-source/commit/84b518cdbcb1b33059002aa865e73f13d081d7bd) · [SHA-256 checksum](Alice-AI-Android-0.116.0.apk.sha256)
+[Source commit](https://github.com/Superkamidende69/Alice-apk-source/commit/84b518cdbcb1b33059002aa865e73f13d081d7bd)
 
 ## Alice AI 0.114.0 — LFM3 Uncensored ARA media pairing
 
