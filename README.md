@@ -1,8 +1,16 @@
 # Alice AI for Android
 
-[Download Alice AI 0.126.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/refs/heads/main/Alice-AI-Android-0.126.0.apk)
+[Download Alice AI 0.127.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/refs/heads/main/Alice-AI-Android-0.127.0.apk)
 
 Open the downloaded APK on your phone or tablet to install it. Models are downloaded separately inside Alice AI.
+
+## Alice AI 0.127.0 — Bella offline voice
+
+Open **Settings → Voice → Voice downloads** and choose **Bella · Kitten · US English**. The Kitten Nano INT8 voice pack is about 55 MB. Tap **Preview voice** to hear Bella after the download.
+
+This signed APK supports ARM64 devices running Android 8.0 or later. Version code 165. The voice pack import was verified, and Bella and Amy both produced speech in Linux tests. Bella ran slower than real time in the Linux check. Android latency and memory use are pending device testing.
+
+[Source commit](https://github.com/Superkamidende69/Alice-apk-source/commit/59fc1aaaa71e87912d67afe332803624074fab42) · [SHA-256 checksum](Alice-AI-Android-0.127.0.apk.sha256)
 
 ## Alice AI 0.126.0 — Black, gray and white redesign
 
@@ -12,7 +20,7 @@ Open the downloaded APK on your phone or tablet to install it. Models are downlo
 
 This signed APK supports ARM64 devices running Android 8.0 or later. Version code 164. All 19 targeted tests passed, including grayscale checks on rendered screens. Physical-device testing is pending.
 
-[Source commit](https://github.com/Superkamidende69/Alice-apk-source/commit/0daa8b86217549aaa76970d54753192494059332) · [SHA-256 checksum](Alice-AI-Android-0.126.0.apk.sha256)
+[Source commit](https://github.com/Superkamidende69/Alice-apk-source/commit/0daa8b86217549aaa76970d54753192494059332)
 
 ## Alice AI 0.125.0 — Phone and tablet redesign
 
