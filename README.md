@@ -1,8 +1,16 @@
 # Alice AI for Android
 
-[Download Alice AI 0.127.0 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/refs/heads/main/Alice-AI-Android-0.127.0.apk)
+[Download Alice AI 0.127.1 for ARM64 Android](https://github.com/Superkamidende69/Alice-APK/raw/refs/heads/main/Alice-AI-Android-0.127.1.apk)
 
 Open the downloaded APK on your phone or tablet to install it. Models are downloaded separately inside Alice AI.
+
+## Alice AI 0.127.1 — Quicker speech for Bella
+
+Bella speaks at a quicker pace in replies and previews. The sample went from 6.5 seconds to 5.6 seconds in a desktop synthesis check. Adjust her pace under **Settings → Voice → Playback speed**.
+
+This signed APK supports ARM64 devices running Android 8.0 or later. Version code 166. Android performance remains unmeasured.
+
+[Source commit](https://github.com/Superkamidende69/Alice-apk-source/commit/129a249ab940f202995482ac5f069dc36f4992c3) · [SHA-256 checksum](Alice-AI-Android-0.127.1.apk.sha256)
 
 ## Alice AI 0.127.0 — Bella offline voice
 
@@ -10,7 +18,7 @@ Open **Settings → Voice → Voice downloads** and choose **Bella · Kitten · 
 
 This signed APK supports ARM64 devices running Android 8.0 or later. Version code 165. The voice pack import was verified, and Bella and Amy both produced speech in Linux tests. Bella ran slower than real time in the Linux check. Android latency and memory use are pending device testing.
 
-[Source commit](https://github.com/Superkamidende69/Alice-apk-source/commit/59fc1aaaa71e87912d67afe332803624074fab42) · [SHA-256 checksum](Alice-AI-Android-0.127.0.apk.sha256)
+[Source commit](https://github.com/Superkamidende69/Alice-apk-source/commit/59fc1aaaa71e87912d67afe332803624074fab42)
 
 ## Alice AI 0.126.0 — Black, gray and white redesign
 
